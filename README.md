@@ -1,15 +1,15 @@
 <img align="center" src="assets/img/banner.png" alt="Banner" />
 
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand%20Light%20Skin%20Tone.png" alt="Waving Hand Light Skin Tone" width="30" height="30" />
-  Hi there, I'm JasonScripted
+  <img src="" alt="Waving Hand Light Skin Tone" width="30" height="30" />
+  Hi there, I'm Jason Vladimirovich Buss
 </h1>
 
 <h3 align="center">A Developer from Russia</h3>
 
 <img align="right" alt="Coding" width="225" src="assets/img/banner2.gif" />
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium-Light%20Skin%20Tone.png" width="25" height="25" alt="Man Technologist" /> Currently working on **[PyWinTools](https://github.com/JasonType/PyWinTools/)** and **[JasonType.live](https://github.com/JasonType/JasonType.live/)**
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium-Light%20Skin%20Tone.png" width="25" height="25" alt="Man Technologist" /> Currently working on an **Custom EPR/CRM**
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Eight%20O’Clock.png" width="25" height="25" alt="Clock" /> Learning new programming languages
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" height="25" alt="Computer" /> Developer since 2019
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/E-Mail.png" width="25" height="25" alt="E-Mail" /> Contact: **-/-**
@@ -76,15 +76,9 @@
 
 <div align="center">
 
-<a href="https://github.com/JasonScripted" target="_blank">
+<a href="https://github.com/Jason-Vladimirovich-Buss" target="_blank">
 <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
 </a>
-
-<a href="https://www.youtube.com/c/JasonType" target="_blank">
-<img src="https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Badge" />
-</a>
-
-[![Discord Presence](https://lanyard.cnrad.dev/api/1207699590464147557)](https://discord.com/users/1207699590464147557)
 
 </div>
 
@@ -92,11 +86,11 @@
 
 <div align="center">
 
-<a href="https://github.com/JasonScripted/"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JasonScripted&layout=compact&theme=blue_navy" alt="Top Languages" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jason-Vladimirovich-Buss&layout=compact&theme=blue_navy" alt="Top Languages" /></a>
 
-<a href="https://github.com/JasonScripted/"><img src="https://github-readme-stats.vercel.app/api?username=JasonScripted&show_icons=true&count_private=true&hide_border=true&theme=blue_navy" alt="GitHub Stats" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/"><img src="https://github-readme-stats.vercel.app/api?username=Jason-Vladimirovich-Buss&show_icons=true&count_private=true&hide_border=true&theme=blue_navy" alt="GitHub Stats" /></a>
 
-<a href="https://github.com/JasonScripted/"><img src="https://github-profile-trophy.vercel.app/?username=JasonScripted&theme=onedark" alt="GitHub Trophies" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/"><img src="https://github-profile-trophy.vercel.app/?username=Jason-Vladimirovich-Buss&theme=onedark" alt="GitHub Trophies" /></a>
 
 </div>
 
@@ -106,11 +100,7 @@ Check out these projects:
 
 <div align="center">
 
-<a href="https://github.com/JasonScripted/PyWinTools/"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JasonScripted&repo=PyWinTools&theme=blue_navy" alt="PyWinTools" /></a>
-
-<a href="https://github.com/JasonScripted/JasonType.live/"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JasonScripted&repo=JasonType.live&theme=blue_navy" alt="JasonType.live" /></a>
-
-<a href="https://github.com/JasonScripted/JasonType-License/"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JasonScripted&repo=JasonType-License&theme=blue_navy" alt="JasonType-License" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/JasonType-License/"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Jason-Vladimirovich-Buss&repo=JasonType-License&theme=blue_navy" alt="JasonType-License" /></a>
 
 </div>
 
@@ -119,7 +109,7 @@ Check out these projects:
 <div align="center">
 
 <a href="https://ko-fi.com/jasontype/">
-<img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Support JasonType on Ko-fi" />
+<img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Support Jason-Vladimirovich-Buss on Ko-fi" />
 </a>
 
 </div>

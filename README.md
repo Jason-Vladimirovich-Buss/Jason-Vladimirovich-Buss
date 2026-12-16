@@ -1,4 +1,4 @@
-<img align="center" src="assets/img/banner.pn" alt="Banner" />
+<img align="center" src="assets/img/banner.jpg" alt="Banner" />
 
 <h1 align="center">
   <img src="" alt="Waving Hand Light Skin Tone" width="30" height="30" />

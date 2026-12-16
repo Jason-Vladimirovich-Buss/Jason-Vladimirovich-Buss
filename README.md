@@ -1,7 +1,6 @@
 <img align="center" src="assets/img/banner.jpg" alt="Banner" />
 
 <h1 align="center">
-  <img src="" alt="Waving Hand Light Skin Tone" width="30" height="30" />
   Hi there, I'm Jason Vladimirovich Buss
 </h1>
 

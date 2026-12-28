@@ -2,6 +2,6 @@
 <defs><linearGradient id="line" x2="1"><stop stop-color="#1d4ed8" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/></linearGradient></defs>
 <rect width="1200" height="100" rx="14" fill="#071225"/><path d="M0 50H1200" stroke="#1e3a5f" stroke-width="1"/>
 <path d="M0 50H1200" stroke="url(#line)" stroke-width="3" stroke-dasharray="90 1110"><animate attributeName="stroke-dashoffset" from="1200" to="0" dur="5s" repeatCount="indefinite"/></path>
-<g font-family="monospace" font-size="12" fill="#93c5fd" letter-spacing="2"><text x="34" y="32">SYSTEM STATUS</text><text x="34" y="73" fill="#64748b">ALWAYS BUILDING</text><text x="1165" y="32" text-anchor="end">JASONTYPE / LIVE</text><text x="1165" y="73" text-anchor="end" fill="#64748b">DESIGN · DEVELOP · SECURE</text></g>
+<g font-family="monospace" font-size="12" fill="#93c5fd" letter-spacing="2"><text x="34" y="32">SYSTEM STATUS</text><text x="34" y="73" fill="#64748b">ALWAYS BUILDING</text><text x="1165" y="32" text-anchor="end">PROFILE / LIVE</text><text x="1165" y="73" text-anchor="end" fill="#64748b">DESIGN · DEVELOP · SECURE</text></g>
 <circle cx="600" cy="50" r="6" fill="#38bdf8"><animate attributeName="r" values="4;8;4" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="600" cy="50" r="15" fill="none" stroke="#38bdf8" opacity=".55"><animate attributeName="r" values="10;24;10" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="1.8s" repeatCount="indefinite"/></circle>
 </svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180">
+<defs><linearGradient id="f" x2="1"><stop stop-color="#050816"/><stop offset=".5" stop-color="#10264b"/><stop offset="1" stop-color="#050816"/></linearGradient><linearGradient id="s"><stop stop-color="#1d4ed8"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect width="1200" height="180" rx="18" fill="url(#f)"/><path d="M0 90 Q300 10 600 90 T1200 90" fill="none" stroke="#2563eb" stroke-opacity=".35" stroke-width="1"/><path d="M0 110 Q300 30 600 110 T1200 110" fill="none" stroke="url(#s)" stroke-width="2" stroke-dasharray="10 14"><animate attributeName="stroke-dashoffset" from="0" to="-96" dur="8s" repeatCount="indefinite"/></path>
+<text x="600" y="77" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="5">ENGINEER THE POSSIBLE</text><text x="600" y="135" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="12" letter-spacing="4">JASONTYPE  ·  JASON VLADIMIROVICH BUSS</text>
+</svg>

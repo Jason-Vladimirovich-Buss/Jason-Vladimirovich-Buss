@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Jason Wladimirowitsch Buss — JasonType" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovic Buss — JasonType" />
 
 <br/>
 
@@ -27,7 +27,7 @@
 
 ### Building with intent. Engineering with precision.
 
-I'm **Jason Wladimirowitsch Buss**, an independent software developer from Germany. Since 2019, I've been exploring how software is designed, built, secured and improved.
+I'm **Jason Vladimirovic Buss**, an independent software developer from Germany. Since 2019, I've been exploring how software is designed, built, secured and improved.
 
 My work and interests sit at the intersection of **software engineering, application development and cybersecurity**. I enjoy turning ideas into working products, understanding systems from the inside and continuously expanding my technical range.
 
@@ -188,6 +188,6 @@ An independent enterprise software project.
 
 <img src="./assets/profile-footer.svg" width="100%" alt="JasonType animated footer" />
 
-<sub>© JASONTYPE · JASON WLADIMIROWITSCH BUSS</sub>
+<sub>© JASONTYPE · JASON VLADIMIROVIC BUSS</sub>
 
 </div>

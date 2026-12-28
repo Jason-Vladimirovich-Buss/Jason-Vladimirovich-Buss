@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss — JasonType" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Jason Wladimirowitsch Buss — JasonType" />
 
 <br/>
 
@@ -9,7 +9,6 @@
 <br/>
 
 <a href="https://github.com/Jason-Vladimirovich-Buss"><img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://jasontype.live"><img src="https://img.shields.io/badge/JASONTYPE.LIVE-123B83?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=2563eb&label=PROFILE+SIGNALS" alt="Profile views" />
 
 <br/><br/>
@@ -28,7 +27,7 @@
 
 ### Building with intent. Engineering with precision.
 
-I'm **Jason Vladimirovich Buss**, an independent software developer from Germany. Since 2019, I've been exploring how software is designed, built, secured and improved.
+I'm **Jason Wladimirowitsch Buss**, an independent software developer from Germany. Since 2019, I've been exploring how software is designed, built, secured and improved.
 
 My work and interests sit at the intersection of **software engineering, application development and cybersecurity**. I enjoy turning ideas into working products, understanding systems from the inside and continuously expanding my technical range.
 
@@ -189,6 +188,6 @@ An independent enterprise software project.
 
 <img src="./assets/profile-footer.svg" width="100%" alt="JasonType animated footer" />
 
-<sub>© JASONTYPE · JASON VLADIMIROVICH BUSS</sub>
+<sub>© JASONTYPE · JASON WLADIMIROWITSCH BUSS</sub>
 
 </div>

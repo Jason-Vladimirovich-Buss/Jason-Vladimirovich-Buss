@@ -63,6 +63,8 @@ Browse my repositories for other development work and technical experiments.
 
 <sub>JASON VLADIMIROVICH BUSS</sub>
 
-جَيْسُون
+<br/>
+
+<sub dir="rtl">جَيْسُون فْلَادِيمِيرُوفِيتْش بُوس</sub>
 
 </div>

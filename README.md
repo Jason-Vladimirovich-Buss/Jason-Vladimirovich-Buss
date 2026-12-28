@@ -90,7 +90,7 @@ An enterprise-oriented application project focused on digital workflows and prac
 
 **Focus:** Application development · Enterprise workflows
 
-<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR">VIEW PROJECT ↗</a>
+<sub>PRIVATE REPOSITORY · NOT PUBLICLY ACCESSIBLE</sub>
 
 </td>
 <td width="50%" valign="top">

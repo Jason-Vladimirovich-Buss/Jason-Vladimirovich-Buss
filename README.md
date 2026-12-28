@@ -1,45 +1,46 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss — animated digital engineering profile" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2400&pause=700&color=60A5FA&center=true&vCenter=true&width=850&lines=INDEPENDENT+SOFTWARE+DEVELOPER;ENGINEERING+SOFTWARE+SINCE+2019;SOFTWARE+ARCHITECTURE+%2F+APPLICATION+SECURITY;CYBERSECURITY+%2F+NETWORKING;TURNING+IDEAS+INTO+DIGITAL+PRODUCTS" alt="Animated profile headline" />
-
-<br/>
-
-<a href="https://github.com/Jason-Vladimirovich-Buss"><img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=2563eb&label=PROFILE+SIGNALS" alt="Profile views" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=1900&pause=650&color=67E8F9&center=true&vCenter=true&width=900&lines=SOFTWARE+ENGINEERING;APPLICATION+DEVELOPMENT;CYBERSECURITY+%2F+NETWORKING;IDEAS+INTO+REAL+SOFTWARE" alt="Animated engineering headline" />
 
 <br/><br/>
 
-<img src="./assets/profile-signal.svg" width="100%" alt="Animated profile system signal" />
+<a href="https://github.com/Jason-Vladimirovich-Buss"><img src="https://img.shields.io/badge/GITHUB-070B18?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=2563eb&label=VISITORS" alt="Profile visitors" />
+<img src="https://img.shields.io/badge/BASED_IN-GERMANY-111827?style=for-the-badge&logo=googlemaps&logoColor=67e8f9" alt="Based in Germany" />
+
+<br/><br/>
+
+<img src="./assets/profile-signal.svg" width="100%" alt="Animated system signal" />
 
 </div>
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="27" alt="" /> 01 / THE DEVELOPER
+## 01 / ABOUT
 
 <table>
 <tr>
-<td width="62%" valign="middle">
+<td width="65%" valign="middle">
 
-### Building with intent. Engineering with precision.
+### Curiosity drives. Engineering delivers.
 
-I'm **Jason Vladimirovich Buss**, an independent software developer from Germany. Since 2019, I've been exploring how software is designed, built, secured and improved.
+I'm **Jason Vladimirovich Buss**, an independent software developer from Germany. I've been exploring software development since **2019**, with a focus on building applications, understanding systems and continuously improving how things work.
 
-My work and interests sit at the intersection of **software engineering, application development and cybersecurity**. I enjoy turning ideas into working products, understanding systems from the inside and continuously expanding my technical range.
+I enjoy the full process: from an initial idea and technical exploration to implementation, testing and refinement.
 
-- **01 — Build:** independent software and digital products
-- **02 — Understand:** architecture, systems and networking
-- **03 — Secure:** application security and vulnerability research
-- **04 — Improve:** experimentation, iteration and lifelong learning
+- **Software** — application development and digital products
+- **Systems** — operating systems, architecture and networking
+- **Security** — application security and responsible research
+- **Mindset** — curiosity, precision and continuous learning
 
 </td>
-<td width="38%" align="center" valign="middle">
+<td width="35%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2200&pause=850&color=38BDF8&center=true&vCenter=true&width=300&height=110&lines=THINK+IN+SYSTEMS;WRITE+CLEAN+CODE;BUILD+REAL+THINGS;LEARN+EVERY+DAY" alt="Animated engineering principles" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=650&color=A78BFA&center=true&vCenter=true&width=280&height=130&lines=THINK+DEEPER;BUILD+SMARTER;STAY+CURIOUS;NEVER+STOP" alt="Animated mindset" />
 
 </td>
 </tr>
@@ -47,7 +48,7 @@ My work and interests sit at the intersection of **software engineering, applica
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="27" alt="" /> 02 / TECHNOLOGY MATRIX
+## 02 / TECHNOLOGY CONSTELLATION
 
 <div align="center">
 
@@ -59,27 +60,27 @@ My work and interests sit at the intersection of **software engineering, applica
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=620&lines=LANGUAGES+ARE+TOOLS.;ARCHITECTURE+IS+THE+FOUNDATION.;EXECUTION+IS+THE+DIFFERENCE." alt="Animated technology statement" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2100&pause=700&color=67E8F9&center=true&vCenter=true&width=650&lines=EXPLORE+THE+STACK;CONNECT+THE+IDEAS;MAKE+TECHNOLOGY+USEFUL" alt="Animated technology tagline" />
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="27" alt="" /> 03 / SYSTEM ENVIRONMENTS
+## 03 / ENVIRONMENTS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=windows,kali,linux&theme=dark" alt="Operating systems" />
+<img src="https://skillicons.dev/icons?i=windows,kali,linux&theme=dark" alt="Operating systems and environments" />
 
 <br/><br/>
 
-<sub>WINDOWS · KALI LINUX · LINUX ENVIRONMENTS</sub>
+<sub>WINDOWS　/　KALI LINUX　/　LINUX</sub>
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="27" alt="" /> 04 / ENGINEERING TOOLKIT
+## 04 / TOOLCHAIN
 
 <div align="center">
 
@@ -87,17 +88,17 @@ My work and interests sit at the intersection of **software engineering, applica
 
 <br/><br/>
 
-<sub>DEVELOPMENT · VERSION CONTROL · TERMINAL WORKFLOWS</sub>
+<sub>DEVELOPMENT　/　VERSION CONTROL　/　TERMINAL WORKFLOWS</sub>
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" width="27" alt="" /> 05 / SECURITY PRACTICE
+## 05 / SECURITY & SYSTEMS
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=2200&pause=800&color=38BDF8&center=true&vCenter=true&width=680&lines=SECURITY+IS+PART+OF+ENGINEERING;ANALYZE+%2F+UNDERSTAND+%2F+HARDEN;RESPONSIBLE+VULNERABILITY+DISCLOSURE" alt="Animated security headline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1900&pause=700&color=67E8F9&center=true&vCenter=true&width=700&lines=UNDERSTAND+THE+SYSTEM;IDENTIFY+THE+WEAKNESS;IMPROVE+THE+DEFENSE" alt="Animated security workflow" />
 
 </div>
 
@@ -107,7 +108,7 @@ My work and interests sit at the intersection of **software engineering, applica
 
 **APPLICATION SECURITY**
 
-<sub>Secure development · attack surface awareness</sub>
+<sub>Secure development · attack-surface awareness</sub>
 
 </td>
 <td width="33%" align="center" valign="top">
@@ -121,7 +122,7 @@ My work and interests sit at the intersection of **software engineering, applica
 
 **NETWORK & SYSTEMS**
 
-<sub>Network security · system hardening</sub>
+<sub>Networking · system hardening</sub>
 
 </td>
 </tr>
@@ -129,11 +130,11 @@ My work and interests sit at the intersection of **software engineering, applica
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="27" alt="" /> 06 / GITHUB TELEMETRY
+## 06 / GITHUB TELEMETRY
 
 <div align="center">
 
-<sub>PROFILE ACTIVITY · LANGUAGE DISTRIBUTION · CONTRIBUTION HISTORY</sub>
+<sub>LANGUAGE DISTRIBUTION · CONTRIBUTION HISTORY · ACTIVITY</sub>
 
 <br/><br/>
 
@@ -141,36 +142,34 @@ My work and interests sit at the intersection of **software engineering, applica
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=MEASURE+PROGRESS.;STAY+CONSISTENT.;KEEP+SHIPPING." alt="Animated progress motto" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2200&pause=700&color=A78BFA&center=true&vCenter=true&width=620&lines=TRACK+THE+PROGRESS;FOCUS+ON+THE+CRAFT;SHIP+WHAT+MATTERS" alt="Animated progress line" />
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="27" alt="" /> 07 / SELECTED BUILDS
+## 07 / SELECTED BUILDS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**LICENSE MANAGEMENT**
-
 ### License Management System
 
-A software licensing project focused on license management.
+Software licensing project focused on license management.
 
-<sub>INDEPENDENT PROJECT · SOFTWARE</sub>
+<sub>SOFTWARE · INDEPENDENT PROJECT</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR"><img src="https://img.shields.io/badge/PROJECT_02-CUSTOM_EPR_CMR-123B83?style=for-the-badge&logo=github&logoColor=white" alt="Custom EPR CMR" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR"><img src="https://img.shields.io/badge/OPEN_PROJECT-CUSTOM_EPR_CMR-172554?style=for-the-badge&logo=github&logoColor=67e8f9" alt="Custom EPR CMR repository" /></a>
 
 ### Custom EPR / CMR
 
 An independent enterprise software project.
 
-<sub>INDEPENDENT PROJECT · APPLICATION</sub>
+<sub>APPLICATION · INDEPENDENT PROJECT</sub>
 
 </td>
 </tr>
@@ -178,16 +177,16 @@ An independent enterprise software project.
 
 <div align="center">
 
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-111827?style=for-the-badge&logo=github&logoColor=60A5FA" alt="Explore all repositories" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0B1224?style=for-the-badge&logo=github&logoColor=67e8f9" alt="Explore all repositories" /></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=750&color=60A5FA&center=true&vCenter=true&width=720&lines=THINK+BEYOND+LIMITS.;BUILD+WITH+PRECISION.;ENGINEER+THE+POSSIBLE.;JASON VLADIMIROVICH BUSS." alt="Animated closing statement" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2000&pause=650&color=67E8F9&center=true&vCenter=true&width=760&lines=THINK+BEYOND+LIMITS;CREATE+WITH+PURPOSE;ENGINEER+THE+POSSIBLE;JASON+VLADIMIROVICH+BUSS" alt="Animated closing statement" />
 
 <br/>
 
-<img src="./assets/profile-footer.svg" width="100%" alt="Animated profile footer" />
+<img src="./assets/profile-footer.svg" width="100%" alt="Animated neon profile outro" />
 
-<sub>© JASON VLADIMIROVICH BUSS</sub>
+<sub>© JASON VLADIMIROVICH BUSS · BUILT WITH CURIOSITY</sub>
 
 </div>

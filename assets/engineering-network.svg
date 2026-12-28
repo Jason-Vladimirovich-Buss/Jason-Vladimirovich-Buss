@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="t d">
+<title id="t">Engineering network</title><desc id="d">Animated network of connected engineering disciplines.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="1" y="1" width="1198" height="268" rx="22" fill="#080d1b" stroke="#24304b"/>
+<g stroke="#23314d" stroke-width="1" opacity=".6"><path d="M40 55H1160M40 105H1160M40 155H1160M40 205H1160"/><path d="M150 25V245M300 25V245M450 25V245M600 25V245M750 25V245M900 25V245M1050 25V245"/></g>
+<g fill="none" stroke="url(#g)" stroke-width="2" opacity=".8"><path d="M160 135L390 75L600 135L810 75L1040 135"/><path d="M160 135L390 195L600 135L810 195L1040 135"/><path d="M390 75L390 195M810 75L810 195"/></g>
+<g fill="#0c172b" stroke="url(#g)" stroke-width="2" filter="url(#glow)"><circle cx="160" cy="135" r="31"/><circle cx="390" cy="75" r="25"/><circle cx="390" cy="195" r="25"/><circle cx="600" cy="135" r="39"/><circle cx="810" cy="75" r="25"/><circle cx="810" cy="195" r="25"/><circle cx="1040" cy="135" r="31"/></g>
+<g fill="#dbeafe" font-family="monospace" font-size="12" text-anchor="middle" font-weight="700"><text x="160" y="139">IDEA</text><text x="390" y="79">CODE</text><text x="390" y="199">DESIGN</text><text x="600" y="139" font-size="13">BUILD</text><text x="810" y="79">TEST</text><text x="810" y="199">SECURE</text><text x="1040" y="139">SHIP</text></g>
+<g fill="#67e8f9" font-family="monospace" font-size="10" letter-spacing="2" text-anchor="middle"><text x="600" y=" thirty"> </text><text x="600" y=" thirty"> </text><text x="600" y=" thirty"> </text><text x="600" y=" thirty"> </text><text x="600" y=" thirty"> </text><text x="600" y="30">ENGINEERING LOOP / 01—07</text></g>
+<circle r="5" fill="#fff" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M160 135L390 75L600 135L810 75L1040 135"/></circle>
+<circle r="4" fill="#c4b5fd"><animateMotion dur="6s" repeatCount="indefinite" path="M160 135L390 195L600 135L810 195L1040 135"/></circle>
+<path d="M40 240H1160" stroke="#273653"/><text x="48" y="258" fill="#7185a8" font-family="monospace" font-size="10" letter-spacing="2">CURIOSITY → SYSTEMS THINKING → WORKING SOFTWARE</text>
+</svg>

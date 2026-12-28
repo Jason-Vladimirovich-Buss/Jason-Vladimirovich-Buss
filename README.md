@@ -61,7 +61,7 @@ Browse my repositories for other development work and technical experiments.
 
 <img src="./assets/profile-footer.svg" width="100%" alt="Animated profile outro" />
 
-<h2>جَيْسُون فْلَادِيمِيرُوفِيتْش بُوس</h2>
+<h2>جَيْسُون فْلَادِيمِيرُوفِيتْش بُوسّ</h2>
 <sub>JASON VLADIMIROVICH BUSS</sub>
 
 </div>

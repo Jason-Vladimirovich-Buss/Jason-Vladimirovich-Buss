@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t d">
+<title id="t">Engineering workflow</title><desc id="d">Four connected stages: understand, design, implement and validate.</desc>
+<defs><linearGradient id="g"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="188" rx="20" fill="#070d1b" stroke="#243653"/>
+<path d="M160 91H1040" stroke="#1e3a5f" stroke-width="3"/><path d="M160 91H1040" stroke="url(#g)" stroke-width="2" stroke-dasharray="8 16"><animate attributeName="stroke-dashoffset" from="0" to="-96" dur="4s" repeatCount="indefinite"/></path>
+<g font-family="monospace" text-anchor="middle">
+<g><circle cx="160" cy="91" r="35" fill="#0b1b35" stroke="#22d3ee" stroke-width="2"/><text x="160" y="97" fill="#67e8f9" font-size="17">01</text><text x="160" y="151" fill="#f8fafc" font-size="13" letter-spacing="2">UNDERSTAND</text></g>
+<g><circle cx="453" cy="91" r="35" fill="#0b1b35" stroke="#3b82f6" stroke-width="2"/><text x="453" y="97" fill="#93c5fd" font-size="17">02</text><text x="453" y="151" fill="#f8fafc" font-size="13" letter-spacing="2">DESIGN</text></g>
+<g><circle cx="747" cy="91" r="35" fill="#0b1b35" stroke="#818cf8" stroke-width="2"/><text x="747" y="97" fill="#c4b5fd" font-size="17">03</text><text x="747" y="151" fill="#f8fafc" font-size="13" letter-spacing="2">IMPLEMENT</text></g>
+<g><circle cx="1040" cy="91" r="35" fill="#0b1b35" stroke="#c084fc" stroke-width="2"/><text x="1040" y="97" fill="#e9d5ff" font-size="17">04</text><text x="1040" y="151" fill="#f8fafc" font-size="13" letter-spacing="2">VALIDATE</text></g>
+</g>
+<g fill="#67e8f9"><circle r="4" cx="160" cy="91"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle r="4" cx="453" cy="91"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle><circle r="4" cx="747" cy="91"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle><circle r="4" cx="1040" cy="91"><animate attributeName="opacity" values="1;.2;1" dur="3.2s" repeatCount="indefinite"/></circle></g>
+</svg>

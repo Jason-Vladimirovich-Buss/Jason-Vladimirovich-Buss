@@ -146,18 +146,17 @@ An independent enterprise application project.
 
 <div align="center">
 
-<sub>PROFILE METRICS · CONTRIBUTION INSIGHTS · DEVELOPMENT OVERVIEW</sub>
+<sub>365 DAYS · CONTRIBUTION RHYTHM · RECENT DEVELOPMENT</sub>
 
 <br/><br/>
 
-<img src="./metrics.svg" width="100%" alt="GitHub metrics" />
+<img src="./activity.svg" width="100%" alt="Animated GitHub contribution calendar and recent activity" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2200&pause=700&color=A78BFA&center=true&vCenter=true&width=650&lines=MEASURE+PROGRESS;FOCUS+ON+THE+CRAFT;BUILD+WHAT+MATTERS" alt="Animated progress statement" />
+<sub>A LIVE SNAPSHOT OF THE WORK — UPDATED AUTOMATICALLY EVERY DAY</sub>
 
 </div>
-
 ---
 
 <div align="center">

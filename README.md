@@ -60,6 +60,10 @@ I enjoy the full process: from an initial idea and technical exploration to impl
 
 <br/><br/>
 
+<img src="./assets/tech-pipeline.svg" width="100%" alt="Animated engineering pipeline" />
+
+<br/><br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2100&pause=700&color=67E8F9&center=true&vCenter=true&width=650&lines=EXPLORE+THE+STACK;CONNECT+THE+IDEAS;MAKE+TECHNOLOGY+USEFUL" alt="Animated technology tagline" />
 
 </div>
@@ -128,6 +132,10 @@ I enjoy the full process: from an initial idea and technical exploration to impl
 </tr>
 </table>
 
+<br/>
+
+<img src="./assets/security-radar.svg" width="100%" alt="Animated security radar" />
+
 ---
 
 ## 06 / GITHUB TELEMETRY
@@ -174,6 +182,8 @@ An independent enterprise software project.
 </td>
 </tr>
 </table>
+
+<img src="./assets/project-orbit.svg" width="100%" alt="Animated project timeline" />
 
 <div align="center">
 

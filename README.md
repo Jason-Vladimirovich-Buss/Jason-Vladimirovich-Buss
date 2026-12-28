@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss — JasonType" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss" />
 
 <br/>
 
@@ -13,7 +13,7 @@
 
 <br/><br/>
 
-<img src="./assets/profile-signal.svg" width="100%" alt="Animated JasonType system signal" />
+<img src="./assets/profile-signal.svg" width="100%" alt="Animated profile system signal" />
 
 </div>
 
@@ -153,11 +153,11 @@ My work and interests sit at the intersection of **software engineering, applica
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Jason-Vladimirovich-Buss/JasonType-License"><img src="https://img.shields.io/badge/PROJECT_01-JASONTYPE_LICENSE-0B1730?style=for-the-badge&logo=github&logoColor=60A5FA" alt="JasonType License" /></a>
+**LICENSE MANAGEMENT**
 
-### JasonType License
+### License Management System
 
-A software licensing project within the JasonType ecosystem.
+A software licensing project focused on license management.
 
 <sub>INDEPENDENT PROJECT · SOFTWARE</sub>
 
@@ -182,12 +182,12 @@ An independent enterprise software project.
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=750&color=60A5FA&center=true&vCenter=true&width=720&lines=THINK+BEYOND+LIMITS.;BUILD+WITH+PRECISION.;ENGINEER+THE+POSSIBLE.;JASONTYPE." alt="Animated closing statement" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=750&color=60A5FA&center=true&vCenter=true&width=720&lines=THINK+BEYOND+LIMITS.;BUILD+WITH+PRECISION.;ENGINEER+THE+POSSIBLE.;JASON VLADIMIROVICH BUSS." alt="Animated closing statement" />
 
 <br/>
 
-<img src="./assets/profile-footer.svg" width="100%" alt="JasonType animated footer" />
+<img src="./assets/profile-footer.svg" width="100%" alt="Animated profile footer" />
 
-<sub>© JASONTYPE · JASON VLADIMIROVIC BUSS</sub>
+<sub>© JASON VLADIMIROVICH BUSS</sub>
 
 </div>

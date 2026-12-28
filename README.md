@@ -84,7 +84,7 @@ My work and interests sit at the intersection of **software engineering, applica
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github, terminal&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,bash&theme=dark" alt="Development tools" />
 
 <br/><br/>
 

@@ -1,25 +1,38 @@
-<img align="center" src="assets/img/banner.jpg" alt="Banner" />
+<div align="center">
 
-<h1 align="center">
-  Hi there, I'm Jason Vladimirovich Buss
-</h1>
+<img src="assets/img/banner.jpg" alt="JasonType Banner" width="100%" />
 
-<h3 align="center">A Developer from Russia</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:0B1B3A,100:1D4ED8&text=JASON%20VLADIMIROVICH%20BUSS&fontColor=EAF2FF&fontSize=38&fontAlignY=45&desc=SOFTWARE%20ENGINEERING%20%7C%20CYBERSECURITY&descAlignY=65&descSize=15&animation=fadeIn" width="100%" alt="JasonType animated header" />
 
-<img align="right" alt="Coding" width="225" src="assets/img/banner2.gif" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=INDEPENDENT+SOFTWARE+DEVELOPER;DEVELOPER+SINCE+2019;SOFTWARE+ENGINEERING;CYBERSECURITY+%26+NETWORKING;BUILDING+DIGITAL+SOLUTIONS" alt="Animated introduction" />
 
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium-Light%20Skin%20Tone.png" width="25" height="25" alt="Man Technologist" /> Currently working on an **Custom EPR/CRM**
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Eight%20O’Clock.png" width="25" height="25" alt="Clock" /> Learning new programming languages
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="25" height="25" alt="Computer" /> Developer since 2019
-- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/E-Mail.png" width="25" height="25" alt="E-Mail" /> Contact: **-/-**
+<p>
+  <a href="https://github.com/Jason-Vladimirovich-Buss"><img src="https://img.shields.io/badge/GitHub-JasonType-0B1B3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://jasontype.live"><img src="https://img.shields.io/badge/Website-jasontype.live-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=1D4ED8&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Information.png" width="25" height="25" alt="Information" /> About Me
+</div>
 
-<table>
-<tr>
-<td valign="top" width="33%">
+---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" width="25" height="25" alt="Graduation Cap" /> Programming Languages  
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" width="26" alt="" /> About Me
+
+<img align="right" src="assets/img/banner2.gif" width="220" alt="Development animation" />
+
+Independent software developer from Germany, building digital products and exploring secure, reliable software architecture.
+
+- **Developer since 2019**
+- Software development and modern application architecture
+- Cybersecurity, vulnerability research and networking
+- Web technologies and independent software projects
+- Continuous learning and practical experimentation
+
+<br clear="right"/>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="26" alt="" /> Programming Languages & Technologies
 
 <div align="center">
 
@@ -40,75 +53,69 @@
 
 </div>
 
-</td>
+---
 
-<td valign="top" width="33%">
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="25" height="25" alt="Gear" /> Operating Systems
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Computer.png" width="26" alt="" /> Operating Systems
 
 <div align="center">
 
-<a href="https://www.microsoft.com/de-de/software-download/windows11/"><img src="assets/img/win11.png" alt="Windows 11" height="50" /></a>
-<a href="https://www.kali.org/"><img src="assets/img/kalilinux.svg" alt="Kali Linux" height="50" /></a>
+<a href="https://www.microsoft.com/de-de/software-download/windows11/"><img src="assets/img/win11.png" alt="Windows 11" height="55" /></a>
+<a href="https://www.kali.org/"><img src="assets/img/kalilinux.svg" alt="Kali Linux" height="55" /></a>
 
 </div>
 
-</td>
+---
 
-<td valign="top" width="33%">
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" height="30" alt="Tools" /> Tools
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="26" alt="" /> Development Tools
 
 <div align="center">
 
 <a href="https://code.visualstudio.com/"><img src="assets/img/vscode.svg" alt="Visual Studio Code" height="50" /></a>
 <a href="https://visualstudio.microsoft.com/"><img src="assets/img/vscodestudio.png" alt="Visual Studio" height="50" /></a>
-<img src="assets/img/terminal.png" alt="Terminal Icon" height="50" />
+<img src="assets/img/terminal.png" alt="Terminal" height="50" />
 
 </div>
 
-</td>
-</tr>
-</table>
+---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png" width="25" height="25" alt="Globe" /> Socials
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" width="26" alt="" /> Cybersecurity
+
+- Application security
+- Vulnerability analysis
+- Network security
+- Secure software development
+- Responsible vulnerability disclosure
+- System hardening
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="26" alt="" /> GitHub Statistics
 
 <div align="center">
 
-<a href="https://github.com/Jason-Vladimirovich-Buss" target="_blank">
-<img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
-</a>
+<img src="./metrics.svg" alt="Automatically generated GitHub metrics" width="100%" />
+
+<sub>GENERATED AUTOMATICALLY · UPDATED DAILY · POWERED BY GITHUB ACTIONS</sub>
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="25" height="25" alt="Rocket" /> GitHub Stats  
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Construction.png" width="26" alt="" /> Projects
 
 <div align="center">
 
-<a href="https://github.com/Jason-Vladimirovich-Buss/"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jason-Vladimirovich-Buss&layout=compact&theme=blue_navy" alt="Top Languages" /></a>
-
-<a href="https://github.com/Jason-Vladimirovich-Buss/"><img src="https://github-readme-stats.vercel.app/api?username=Jason-Vladimirovich-Buss&show_icons=true&count_private=true&hide_border=true&theme=blue_navy" alt="GitHub Stats" /></a>
-
-<a href="https://github.com/Jason-Vladimirovich-Buss/"><img src="https://github-profile-trophy.vercel.app/?username=Jason-Vladimirovich-Buss&theme=onedark" alt="GitHub Trophies" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/JasonType-License"><img src="https://img.shields.io/badge/JasonType--License-View%20Repository-0B1B3A?style=for-the-badge&logo=github" alt="JasonType-License" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR"><img src="https://img.shields.io/badge/Custom--EPR--CMR-View%20Repository-1D4ED8?style=for-the-badge&logo=github" alt="Custom-EPR-CMR" /></a>
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Construction.png" width="25" height="25" alt="Construction" /> Projects  
-
-Check out these projects:
+---
 
 <div align="center">
 
-<a href="https://github.com/Jason-Vladimirovich-Buss/JasonType-License/"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Jason-Vladimirovich-Buss&repo=JasonType-License&theme=blue_navy" alt="JasonType-License" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=BUILDING+WITH+PURPOSE.;LEARNING+WITHOUT+LIMITS.;SECURITY+BY+DESIGN." alt="Animated motto" />
 
-</div>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Hot%20Beverage.png" width="25" height="25" alt="Hot Beverage" /> Support Me  
-
-<div align="center">
-
-<a href="https://ko-fi.com/jasontype/">
-<img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Support Jason-Vladimirovich-Buss on Ko-fi" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1B3A,100:1D4ED8&height=100&section=footer" width="100%" alt="Animated footer" />
 
 </div>

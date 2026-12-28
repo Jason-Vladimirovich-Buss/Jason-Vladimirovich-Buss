@@ -69,7 +69,7 @@ My focus is not just writing code. It's understanding the problem, choosing a se
 
 <div align="center">
 
-<img src="./assets/tech-pipeline.svg" width="100%" alt="Engineering workflow from idea to release" />
+<img src="./assets/engineering-workflow.svg" width="100%" alt="Engineering workflow from idea to release" />
 
 </div>
 

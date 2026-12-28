@@ -146,15 +146,17 @@ An independent enterprise application project.
 
 <div align="center">
 
-<sub>365 DAYS · CONTRIBUTION RHYTHM · RECENT DEVELOPMENT</sub>
+<sub>CONTRIBUTION FLOW　/　LAST 31 DAYS</sub>
 
 <br/><br/>
 
-<img src="./activity.svg" width="100%" alt="Animated GitHub contribution calendar and recent activity" />
+<a href="https://github.com/Jason-Vladimirovich-Buss">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jason-Vladimirovich-Buss&bg_color=080d1b&color=9fb3d9&line=22d3ee&point=c084fc&area_color=0d2539&area=true&hide_border=true&custom_title=Contribution%20Activity%20%2F%2031%20Days&radius=14&height=260&days=31" width="100%" alt="GitHub contribution activity over the last 31 days" />
+</a>
 
-<br/><br/>
+<br/>
 
-<sub>A LIVE SNAPSHOT OF THE WORK — UPDATED AUTOMATICALLY EVERY DAY</sub>
+<sub>CODE · BUILD · REPEAT</sub>
 
 </div>
 ---

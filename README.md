@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss — animated digital engineering profile" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss — digital engineering" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=1900&pause=650&color=67E8F9&center=true&vCenter=true&width=900&lines=SOFTWARE+ENGINEERING;APPLICATION+DEVELOPMENT;CYBERSECURITY+%2F+NETWORKING;IDEAS+INTO+REAL+SOFTWARE" alt="Animated engineering headline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=1900&pause=650&color=67E8F9&center=true&vCenter=true&width=900&lines=SOFTWARE+ENGINEERING;APPLICATION+DEVELOPMENT;SYSTEMS+%26+NETWORKING;SECURITY-MINDED+BUILDING;IDEAS+INTO+REAL+SOFTWARE" alt="Animated engineering headline" />
 
 <br/><br/>
 
-<a href="https://github.com/Jason-Vladimirovich-Buss"><img src="https://img.shields.io/badge/GITHUB-070B18?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=2563eb&label=VISITORS" alt="Profile visitors" />
+<a href="https://github.com/Jason-Vladimirovich-Buss"><img src="https://img.shields.io/badge/GITHUB-080D1B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
 <img src="https://img.shields.io/badge/BASED_IN-GERMANY-111827?style=for-the-badge&logo=googlemaps&logoColor=67e8f9" alt="Based in Germany" />
 
 <br/><br/>
@@ -18,37 +18,39 @@
 
 </div>
 
-<br/>
-
-## 01 / ABOUT
-
-<table>
-<tr>
-<td width="65%" valign="middle">
-
-### Curiosity drives. Engineering delivers.
-
-I'm **Jason Vladimirovich Buss**, an independent software developer from Germany. I've been exploring software development since **2019**, with a focus on building applications, understanding systems and continuously improving how things work.
-
-I enjoy the full process: from an initial idea and technical exploration to implementation, testing and refinement.
-
-- **Software** — application development and digital products
-- **Systems** — operating systems, architecture and networking
-- **Security** — application security and responsible research
-- **Mindset** — curiosity, precision and continuous learning
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1800&pause=650&color=A78BFA&center=true&vCenter=true&width=280&height=130&lines=THINK+DEEPER;BUILD+SMARTER;STAY+CURIOUS;NEVER+STOP" alt="Animated mindset" />
-
-</td>
-</tr>
-</table>
-
 ---
 
-## 02 / TECHNOLOGY CONSTELLATION
+<div align="center">
+
+<sub>01 — PROFILE / THE PERSON BEHIND THE BUILDS</sub>
+
+# Jason Vladimirovich Buss
+
+**Independent developer · Software enthusiast · Lifelong learner**
+
+Germany　·　Exploring since 2019
+
+</div>
+
+I'm an independent software developer interested in how technology works — from the code behind an application to the systems and networks that support it. I enjoy turning ideas into practical software, learning unfamiliar technologies and refining projects through experimentation.
+
+My approach is straightforward: understand the problem, build with purpose, test carefully and keep improving.
+
+<img src="./assets/developer-console.svg" width="100%" alt="Animated developer terminal and engineering principles" />
+
+## 02 — ENGINEERING MINDSET
+
+<div align="center">
+
+| <img src="https://img.shields.io/badge/01-EXPLORE-0B2239?style=for-the-badge&logoColor=67e8f9" alt="Explore" /> | <img src="https://img.shields.io/badge/02-ENGINEER-172554?style=for-the-badge" alt="Engineer" /> | <img src="https://img.shields.io/badge/03-REFINE-312E81?style=for-the-badge" alt="Refine" /> |
+|:---:|:---:|:---:|
+| Learn the technology and understand the challenge. | Turn concepts into structured, usable solutions. | Test, improve and keep moving forward. |
+
+</div>
+
+<img src="./assets/engineering-network.svg" width="100%" alt="Animated engineering network from idea to release" />
+
+## 03 — TECHNOLOGY UNIVERSE
 
 <div align="center">
 
@@ -60,103 +62,52 @@ I enjoy the full process: from an initial idea and technical exploration to impl
 
 <br/><br/>
 
-<img src="./assets/tech-pipeline.svg" width="100%" alt="Animated engineering pipeline" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2100&pause=700&color=67E8F9&center=true&vCenter=true&width=650&lines=EXPLORE+THE+STACK;CONNECT+THE+IDEAS;MAKE+TECHNOLOGY+USEFUL" alt="Animated technology tagline" />
+<img src="./assets/tech-pipeline.svg" width="100%" alt="Animated technology pipeline" />
 
 </div>
 
----
-
-## 03 / ENVIRONMENTS
+## 04 — SYSTEMS & ENVIRONMENTS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=windows,kali,linux&theme=dark" alt="Operating systems and environments" />
+<img src="https://skillicons.dev/icons?i=windows,kali,linux&theme=dark" alt="Windows, Kali Linux and Linux" />
 
-<br/><br/>
+<br/>
 
 <sub>WINDOWS　/　KALI LINUX　/　LINUX</sub>
 
 </div>
 
----
-
-## 04 / TOOLCHAIN
+## 05 — DEVELOPMENT TOOLCHAIN
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,bash&theme=dark" alt="Development tools" />
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,git,github,bash&theme=dark" alt="Visual Studio Code, Visual Studio, Git, GitHub and Bash" />
 
 <br/><br/>
 
-<sub>DEVELOPMENT　/　VERSION CONTROL　/　TERMINAL WORKFLOWS</sub>
+<sub>CODE EDITORS　·　VERSION CONTROL　·　TERMINAL WORKFLOWS</sub>
 
 </div>
 
----
-
-## 05 / SECURITY & SYSTEMS
+## 06 — SECURITY & NETWORKING
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1900&pause=700&color=67E8F9&center=true&vCenter=true&width=700&lines=UNDERSTAND+THE+SYSTEM;IDENTIFY+THE+WEAKNESS;IMPROVE+THE+DEFENSE" alt="Animated security workflow" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=14&duration=1900&pause=700&color=67E8F9&center=true&vCenter=true&width=760&lines=UNDERSTAND+THE+SYSTEM;IDENTIFY+POTENTIAL+WEAKNESSES;BUILD+WITH+SECURITY+IN+MIND" alt="Animated security workflow" />
 
 </div>
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-**APPLICATION SECURITY**
-
-<sub>Secure development · attack-surface awareness</sub>
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**VULNERABILITY ANALYSIS**
-
-<sub>Research · validation · responsible disclosure</sub>
-
-</td>
-<td width="33%" align="center" valign="top">
-
-**NETWORK & SYSTEMS**
-
-<sub>Networking · system hardening</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
+| AREA | INTERESTS |
+|:--|:--|
+| **Application security** | Secure development, application behavior, attack-surface awareness |
+| **Security research** | Learning, analysis, controlled testing and responsible disclosure |
+| **Networking** | Network fundamentals, protocols and troubleshooting |
+| **Systems** | Operating systems, configuration and system hardening |
 
 <img src="./assets/security-radar.svg" width="100%" alt="Animated security radar" />
 
----
-
-## 06 / GITHUB TELEMETRY
-
-<div align="center">
-
-<sub>LANGUAGE DISTRIBUTION · CONTRIBUTION HISTORY · ACTIVITY</sub>
-
-<br/><br/>
-
-<img src="./metrics.svg" width="100%" alt="Automatically generated GitHub metrics" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2200&pause=700&color=A78BFA&center=true&vCenter=true&width=620&lines=TRACK+THE+PROGRESS;FOCUS+ON+THE+CRAFT;SHIP+WHAT+MATTERS" alt="Animated progress line" />
-
-</div>
-
----
-
-## 07 / SELECTED BUILDS
+## 07 — SELECTED PROJECTS
 
 <table>
 <tr>
@@ -164,39 +115,59 @@ I enjoy the full process: from an initial idea and technical exploration to impl
 
 ### License Management System
 
-Software licensing project focused on license management.
+An independent software project focused on license management and software licensing workflows.
 
-<sub>SOFTWARE · INDEPENDENT PROJECT</sub>
+<sub>SOFTWARE · LICENSE MANAGEMENT</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR"><img src="https://img.shields.io/badge/OPEN_PROJECT-CUSTOM_EPR_CMR-172554?style=for-the-badge&logo=github&logoColor=67e8f9" alt="Custom EPR CMR repository" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-CUSTOM_EPR_CMR-172554?style=for-the-badge&logo=github&logoColor=67e8f9" alt="View Custom EPR CMR repository" /></a>
 
 ### Custom EPR / CMR
 
-An independent enterprise software project.
+An independent enterprise application project.
 
-<sub>APPLICATION · INDEPENDENT PROJECT</sub>
+<sub>APPLICATION DEVELOPMENT · ENTERPRISE SOFTWARE</sub>
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/project-orbit.svg" width="100%" alt="Animated project timeline" />
+<img src="./assets/project-orbit.svg" width="100%" alt="Animated project orbit" />
 
 <div align="center">
 
 <a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0B1224?style=for-the-badge&logo=github&logoColor=67e8f9" alt="Explore all repositories" /></a>
 
+</div>
+
+## 08 — GITHUB ACTIVITY
+
+<div align="center">
+
+<sub>PROFILE METRICS · CONTRIBUTION INSIGHTS · DEVELOPMENT OVERVIEW</sub>
+
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2000&pause=650&color=67E8F9&center=true&vCenter=true&width=760&lines=THINK+BEYOND+LIMITS;CREATE+WITH+PURPOSE;ENGINEER+THE+POSSIBLE;JASON+VLADIMIROVICH+BUSS" alt="Animated closing statement" />
+<img src="./metrics.svg" width="100%" alt="GitHub metrics" />
 
-<br/>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=12&duration=2200&pause=700&color=A78BFA&center=true&vCenter=true&width=650&lines=MEASURE+PROGRESS;FOCUS+ON+THE+CRAFT;BUILD+WHAT+MATTERS" alt="Animated progress statement" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2100&pause=700&color=67E8F9&center=true&vCenter=true&width=820&lines=THINK+BEYOND+LIMITS;CREATE+WITH+PURPOSE;ENGINEER+THE+POSSIBLE;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Animated closing statement" />
+
+<br/><br/>
 
 <img src="./assets/profile-footer.svg" width="100%" alt="Animated neon profile outro" />
 
-<sub>© JASON VLADIMIROVICH BUSS · BUILT WITH CURIOSITY</sub>
+<sub>© JASON VLADIMIROVICH BUSS　·　BUILT WITH CURIOSITY</sub>
 
 </div>

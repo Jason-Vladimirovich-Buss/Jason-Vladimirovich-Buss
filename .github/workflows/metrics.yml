@@ -1,8 +1,8 @@
-name: GitHub Activity
+name: GitHub Metrics
 
 on:
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -13,31 +13,36 @@ permissions:
   contents: write
 
 concurrency:
-  group: github-activity
+  group: github-metrics
   cancel-in-progress: true
 
 jobs:
   generate:
-    name: Generate activity visualization
+    name: Generate profile statistics
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
-      - name: Build activity calendar
+      - name: Generate GitHub Metrics
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: Jason-Vladimirovich-Buss
-          filename: activity.svg
-          template: terminal
-          base: ""
+          filename: metrics.svg
+          template: classic
           config_timezone: Europe/Berlin
           config_display: large
-          config_padding: 10
+          config_padding: 8
           config_animations: yes
-          config_order: isocalendar, activity
+          config_twemoji: yes
+          plugin_languages: yes
+          plugin_languages_limit: 8
+          plugin_languages_sections: most-used
+          plugin_languages_other: yes
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: C
           plugin_activity: yes
-          plugin_activity_limit: 6
-          plugin_activity_days: 30
+          plugin_activity_limit: 5
+          plugin_activity_days: 14

@@ -18,7 +18,7 @@
  <text x="74" y="82" fill="#67e8f9" font-size="13" letter-spacing="4">INDEPENDENT DEVELOPER <tspan fill="#64748b">/</tspan> GERMANY</text>
  <text x="70" y="185" fill="#f8fafc" font-size="54" font-weight="700" letter-spacing="-2">JASON VLADIMIROVICH</text>
  <text x="70" y="250" fill="#f8fafc" font-size="64" font-weight="700" letter-spacing="-2">BUSS<tspan fill="#22d3ee">.</tspan></text>
- <text x="600" y="320" text-anchor="middle" fill="#67e8f9" font-family="'Noto Naskh Arabic','Amiri','Arial',sans-serif" font-size="39" font-weight="700" direction="rtl" unicode-bidi="plaintext" xml:lang="ar">جَيْسُون فْلَادِيمِيرُوفِيتْش بُوس</text>
+ <text x="600" y="320" text-anchor="middle" fill="#67e8f9" font-family="'Noto Naskh Arabic','Amiri','Arial',sans-serif" font-size="39" font-weight="700" direction="rtl" unicode-bidi="plaintext" xml:lang="ar">جَيْسُون فْلَادِيمِيرُوفِيتْش بُوسّ</text>
 
  <rect x="74" y="326" width="500" height="2" rx="1" fill="url(#line)"/>
  <text x="74" y="365" fill="#cbd5e1" font-size="16" letter-spacing="2">SOFTWARE · SYSTEMS · SECURITY</text>

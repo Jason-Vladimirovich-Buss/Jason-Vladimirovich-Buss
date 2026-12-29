@@ -7,10 +7,6 @@
 <div align="center">
 
 <p align="center">
-  <a href="https://github.com/Jason-Vladimirovich-Buss">
-    <img src="https://img.shields.io/badge/PROFILE-OVERVIEW-22D3EE?style=for-the-badge&logo=github&logoColor=67E8F9&labelColor=071426" alt="Profile overview" />
-  </a>
-  &nbsp;&nbsp;
   <a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories">
     <img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-3B82F6?style=for-the-badge&logo=github&logoColor=BFDBFE&labelColor=071426" alt="Explore repositories" />
   </a>
@@ -47,9 +43,6 @@
 
 <div align="center">
 <img src="./assets/profile-work.svg" width="100%" alt="Animated selected work section" />
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-3B82F6?style=for-the-badge&logo=github&logoColor=BFDBFE&labelColor=071426" alt="Explore repositories" />
-</a>
 </div>
 
 <div align="center">

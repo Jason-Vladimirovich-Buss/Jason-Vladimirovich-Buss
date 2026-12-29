@@ -2,7 +2,8 @@ name: Update repository views badge
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    # GitHub Actions scheduled workflows have a minimum interval of 5 minutes.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:

@@ -15,8 +15,13 @@
 
 <br/>
 
-<!-- Compact statistics badges directly below the navigation -->
+<!-- Compact animated live statistics directly below the navigation -->
 <table>
+  <tr>
+    <td align="center"><img src="./assets/badge-live-repositories.svg" width="150" alt="Live public repository count" /></td>
+    <td align="center"><img src="./assets/badge-live-projects.svg" width="150" alt="Live GitHub Projects count" /></td>
+    <td align="center"><img src="./assets/badge-live-stars.svg" width="150" alt="Live total stars across public repositories" /></td>
+  </tr>
   <tr>
     <td align="center" colspan="3">
       <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWERS&color=22d3ee&style=flat-square" alt="GitHub profile views counter" />

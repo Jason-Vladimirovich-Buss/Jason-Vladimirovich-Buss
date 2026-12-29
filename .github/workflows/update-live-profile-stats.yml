@@ -77,7 +77,7 @@ jobs:
             for (const [file, count] of Object.entries(values)) {
               let svg = fs.readFileSync(file, 'utf8');
               if (!svg.includes('id="count"')) throw new Error(`Count placeholder missing in ${file}`);
-              svg = svg.replace(/(<text id="count"[^>]*>)[^<]*(<\\/text>)/, `$1${count}$2`);
+              svg = svg.replace(/(<text id="count"[^>]*>)[^<]*(<\/text>)/, `$1${count}$2`);
               fs.writeFileSync(file, svg);
             }
             console.log(`Updated live stats: ${repoCount} public repositories, ${projectCount} projects, ${starCount} stars.`);

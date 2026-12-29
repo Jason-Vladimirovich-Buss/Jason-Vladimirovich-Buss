@@ -1,22 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Custom EPR / CMR — private GitHub repository</title>
+<desc id="desc">Private project with restricted access. Click the banner to open the repository on GitHub. Source code, files and development history are visible only to authorized collaborators.</desc>
 <defs>
 <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b18"/><stop offset=".55" stop-color="#0b1730"/><stop offset="1" stop-color="#17102c"/></linearGradient>
 <linearGradient id="glow"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
-<filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
-<rect width="1200" height="240" rx="18" fill="url(#bg)" stroke="#25456b"/>
-<path d="M0 232 Q300 210 624 232 T1200 222" fill="none" stroke="url(#glow)" stroke-opacity=".45" stroke-width="2"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 232 Q300 210 624 232 T1200 222;M0 222 Q300 238 624 222 T1200 232;M0 232 Q300 210 624 232 T1200 222"/></path>
-<g><text x="54" y="52" fill="#67e8f9" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing=".4">03  /  SELECTED WORK<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="fill" values="#67e8f9;#67e8f9;#67e8f9" dur="8s" begin="0s" repeatCount="indefinite"/></text><text x="54" y="104" fill="#f8fafc" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing=".4">CUSTOM EPR / CMR<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="fill" values="#f8fafc;#67e8f9;#f8fafc" dur="8s" begin="0.3s" repeatCount="indefinite"/></text><text x="54" y="140" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="500" letter-spacing=".4">Enterprise-oriented application project focused on digital workflows<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="fill" values="#e2e8f0;#67e8f9;#e2e8f0" dur="8s" begin="0.6s" repeatCount="indefinite"/></text><text x="54" y="168" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="500" letter-spacing=".4">and practical software development.<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="fill" values="#e2e8f0;#67e8f9;#e2e8f0" dur="8s" begin="0.9s" repeatCount="indefinite"/></text><text x="54" y="211" fill="#93c5fd" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing=".4">MORE PROJECTS  /  EXPERIMENTS  /  REPOSITORIES<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="fill" values="#93c5fd;#67e8f9;#93c5fd" dur="8s" begin="1.2s" repeatCount="indefinite"/></text></g>
-<g transform="translate(860 82)">
-  <rect x="0" y="0" width="286" height="76" rx="14" fill="#0b1b34" stroke="#3b82f6" stroke-opacity=".8"/>
-  <g transform="translate(22 21)" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="2" y="14" width="30" height="24" rx="5"/>
-    <path d="M8 14V9a9 9 0 0 1 18 0v5"/>
-    <circle cx="17" cy="25" r="2" fill="#67e8f9" stroke="none"/>
-    <path d="M17 27v5"/>
-  </g>
-  <text x="70" y="34" fill="#67e8f9" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">REPOSITORY STATUS</text>
-  <text x="70" y="56" fill="#f8fafc" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing=".5">PRIVATE REPOSITORY</text>
-  <animate attributeName="opacity" values=".82;1;.82" dur="4.5s" repeatCount="indefinite"/>
+<rect width="1200" height="260" rx="18" fill="url(#bg)" stroke="#25456b"/>
+<path d="M0 250 Q300 228 624 250 T1200 240" fill="none" stroke="url(#glow)" stroke-opacity=".5" stroke-width="2"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 250 Q300 228 624 250 T1200 240;M0 240 Q300 256 624 240 T1200 250;M0 250 Q300 228 624 250 T1200 240"/></path>
+<g font-family="Arial, sans-serif">
+<text x="54" y="48" fill="#67e8f9" font-size="17" font-weight="700" letter-spacing="1.5">03  /  SELECTED WORK</text>
+<text x="54" y="98" fill="#f8fafc" font-size="29" font-weight="700" letter-spacing=".5">CUSTOM EPR / CMR</text>
+<text x="54" y="132" fill="#cbd5e1" font-size="16">Enterprise-oriented application project</text>
+<text x="54" y="157" fill="#cbd5e1" font-size="16">for digital workflows and practical software development.</text>
+<rect x="54" y="183" width="480" height="34" rx="8" fill="#0b1b34" stroke="#315477"/>
+<text x="72" y="205" fill="#67e8f9" font-size="14" font-weight="700" letter-spacing=".8">🔒  PRIVATE PROJECT  ·  RESTRICTED ACCESS</text>
+<text x="54" y="242" fill="#93c5fd" font-size="13" font-weight="700" letter-spacing="1">CLICK ANYWHERE ON THIS BANNER TO OPEN THE PROJECT  ↗</text>
 </g>
+<g transform="translate(760 50)">
+<rect width="385" height="158" rx="16" fill="#0b1b34" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="1" y="1" width="383" height="156" rx="15" fill="none" stroke="#67e8f9" stroke-opacity=".18"/>
+<g transform="translate(27 30)" fill="none" stroke="#67e8f9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2" y="19" width="42" height="34" rx="6"/><path d="M10 19V12a13 13 0 0 1 26 0v7"/><circle cx="23" cy="35" r="3" fill="#67e8f9" stroke="none"/><path d="M23 39v7"/>
+</g>
+<text x="91" y="48" fill="#67e8f9" font-size="13" font-weight="700" letter-spacing="1.6">REPOSITORY VISIBILITY</text>
+<text x="91" y="78" fill="#f8fafc" font-size="22" font-weight="700">PRIVATE REPOSITORY</text>
+<path d="M27 101H358" stroke="#294665"/>
+<text x="27" y="124" fill="#cbd5e1" font-size="13">Source code · Project files · History</text>
+<text x="27" y="145" fill="#c084fc" font-size="12" font-weight="700">AUTHORIZED COLLABORATORS ONLY</text>
+<animate attributeName="opacity" values=".88;1;.88" dur="4.5s" repeatCount="indefinite"/>
+</g>
+<rect x="5" y="5" width="1190" height="250" rx="15" fill="none" stroke="url(#glow)" stroke-opacity=".12"><animate attributeName="stroke-opacity" values=".08;.28;.08" dur="5s" repeatCount="indefinite"/></rect>
 </svg>

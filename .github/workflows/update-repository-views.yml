@@ -51,7 +51,8 @@ jobs:
           <g font-family="Arial,Helvetica,sans-serif"><text x="38" y="25" fill="#94a3b8" font-size="10" font-weight="700" letter-spacing="1.4">REPOSITORY VIEWS · 14 DAYS</text><text x="38" y="49" fill="#f8fafc" font-size="20" font-weight="700">${views}</text><text x="222" y="48" fill="#94a3b8" font-size="10" text-anchor="end">unique ${unique}</text></g>
           <path d="M239 33h14m-6 -6 6 6-6 6" fill="none" stroke="#cbd5e1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>`;
-            fs.writeFileSync('assets/badge-profile-views.svg', svg);
+            const refreshedSvg = svg.replace('<svg ', '<svg data-updated="' + new Date().toISOString() + '" ');
+            fs.writeFileSync('assets/badge-profile-views.svg', refreshedSvg);
             console.log(`Updated repository traffic badge: ${views} views, ${unique} unique (last 14 days).`);
           }
           main().catch(error => { console.error(error); process.exit(1); });
@@ -67,4 +68,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/badge-profile-views.svg
           git commit -m "Update repository traffic badge"
+          git pull --rebase origin "${GITHUB_REF_NAME:-main}"
           git push

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="230" height="58" viewBox="0 0 230 58" data-updated="2026-12-29T23:31:38.510Z">
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="58" viewBox="0 0 230 58" data-updated="2026-12-29T23:31:38.510Z" data-updated="2026-12-29T23:35:02.114Z">
 <defs><linearGradient id="edge"><stop stop-color="#c084fc"/><stop offset=".5" stop-color="#67e8f9"/><stop offset="1" stop-color="#c084fc"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <rect x="1.5" y="1.5" width="227" height="55" rx="12" fill="#071426" stroke="url(#edge)" stroke-width="1.8"><animate attributeName="stroke-opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/></rect>
 <circle cx="17" cy="29" r="3.5" fill="#c084fc" filter="url(#glow)"><animate attributeName="r" values="2.5;4.5;2.5" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".45;1;.45" dur="1.8s" repeatCount="indefinite"/></circle>

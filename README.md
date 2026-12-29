@@ -4,23 +4,12 @@
 
 <br/>
 
-<!-- Animated navigation -->
+<!-- Compact animated live statistics — each badge opens its matching GitHub section -->
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories"><img src="./assets/badge-repositories.svg" width="230" alt="Explore repositories" /></a></td>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects"><img src="./assets/badge-projects.svg" width="230" alt="View projects" /></a></td>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars"><img src="./assets/badge-stars.svg" width="230" alt="Starred repositories" /></a></td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Compact animated live statistics directly below the navigation -->
-<table>
-  <tr>
-    <td align="center"><img src="./assets/badge-live-repositories.svg" width="150" alt="Live public repository count" /></td>
-    <td align="center"><img src="./assets/badge-live-projects.svg" width="150" alt="Live GitHub Projects count" /></td>
-    <td align="center"><img src="./assets/badge-live-stars.svg" width="150" alt="Live total stars across public repositories" /></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="./assets/badge-live-repositories.svg" width="150" alt="Live repositories count — click to open all repositories" /></a></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open GitHub projects"><img src="./assets/badge-live-projects.svg" width="150" alt="Live projects count — click to open projects" /></a></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open starred repositories"><img src="./assets/badge-live-stars.svg" width="150" alt="Live stars count — click to open starred repositories" /></a></td>
   </tr>
   <tr>
     <td align="center" colspan="3">

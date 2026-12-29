@@ -87,7 +87,7 @@ jobs:
 
             let profileViews = null;
             try {
-              const badgeResponse = await fetch('https://komarev.com/ghpvc/?username=' + process.env.GH_USERNAME + '&label=PROFILE%20VIEWS&style=flat-square', {
+              const badgeResponse = await fetch('https://komarev.com/ghpvc/?username=' + process.env.GH_USERNAME + '&label=PROFILE%20VIEWS&style=flat-square&refresh=' + Date.now(), {
                 headers: { 'User-Agent': 'github-profile-live-stats' }
               });
               if (!badgeResponse.ok) throw new Error(`Komarev returned HTTP ${badgeResponse.status}`);
@@ -109,7 +109,8 @@ jobs:
               let svg = fs.readFileSync(file, 'utf8');
               if (!svg.includes('id="count"')) throw new Error(`Count placeholder missing in ${file}`);
               svg = svg.replace(/(<text id="count"[^>]*>)[^<]*(<\/text>)/, `$1${count}$2`);
-              svg = svg.replace(/<svg([^>]*)>/, '<svg$1 data-updated="' + new Date().toISOString() + '">');
+              svg = svg.replace(/\sdata-updated="[^"]*"/g, '');
+  svg = svg.replace(/<svg([^>]*)>/, '<svg$1 data-updated="' + new Date().toISOString() + '">');
               fs.writeFileSync(file, svg);
             }
             console.log(`Updated live stats: ${repoCount} repositories (${publicRepoCount} public, ${privateRepoCount} private), ${projectCount} projects, ${starCount} stars.`);
@@ -125,7 +126,14 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/badge-live-repositories.svg assets/badge-live-projects.svg assets/badge-live-stars.svg assets/badge-live-profile-views.svg
+          node <<'NODE'
+          const fs = require('node:fs');
+          const file = 'README.md';
+          let readme = fs.readFileSync(file, 'utf8');
+          readme = readme.replace(/(assets\/badge-live-profile-views\.svg\?v=)[^"&]*/, '$1' + Date.now());
+          fs.writeFileSync(file, readme);
+          NODE
+          git add README.md assets/badge-live-repositories.svg assets/badge-live-projects.svg assets/badge-live-stars.svg assets/badge-live-profile-views.svg
           git commit -m "Update live profile statistics"
           # Rebase on any README/workflow commits made while the stats were fetched.
           git pull --rebase origin "${GITHUB_REF_NAME:-main}"

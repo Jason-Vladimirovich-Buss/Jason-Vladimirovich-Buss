@@ -2,6 +2,7 @@ import { fetchStats } from "./_stats.js";
 
 const BADGES = {
   repositories: { label: "REPOSITORIES", field: "repositories", accent: "#22d3ee" },
+  privateRepositories: { label: "PRIVATE REPOS", field: "privateRepositories", accent: "#a78bfa" },
   projects: { label: "PROJECTS", field: "projects", accent: "#a78bfa" },
   stars: { label: "TOTAL STARS", field: "stars", accent: "#fbbf24" }
 };

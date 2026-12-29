@@ -22,7 +22,7 @@
 
 <br/>
 
-<img src="./assets/badge-profile-views.svg" width="270" alt="Animated GitHub repository traffic badge: views and unique visitors over the last 14 days" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="270" alt="Animated GitHub repository traffic badge: views and unique visitors over the last 14 days" />
 
 <br/><br/>
 

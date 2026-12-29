@@ -24,7 +24,12 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=22D3EE&labelColor=071426&label=PROFILE+VIEWS" alt="Profile views" />
+<table>
+  <tr>
+    <td align="center"><img src="./assets/badge-profile-views.svg" width="180" alt="Animated profile views badge" /></td>
+    <td align="center"><img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=22D3EE&labelColor=071426&label=PROFILE+VIEWS" alt="Profile views" /></td>
+  </tr>
+</table>
 
 </div>
 

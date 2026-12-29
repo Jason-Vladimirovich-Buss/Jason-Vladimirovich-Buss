@@ -110,7 +110,7 @@ jobs:
               if (!svg.includes('id="count"')) throw new Error(`Count placeholder missing in ${file}`);
               svg = svg.replace(/(<text id="count"[^>]*>)[^<]*(<\/text>)/, `$1${count}$2`);
               svg = svg.replace(/\sdata-updated="[^"]*"/g, '');
-  svg = svg.replace(/<svg([^>]*)>/, '<svg$1 data-updated="' + new Date().toISOString() + '">');
+              svg = svg.replace(/<svg([^>]*)>/, '<svg$1 data-updated="' + new Date().toISOString() + '">');
               fs.writeFileSync(file, svg);
             }
             console.log(`Updated live stats: ${repoCount} repositories (${publicRepoCount} public, ${privateRepoCount} private), ${projectCount} projects, ${starCount} stars.`);

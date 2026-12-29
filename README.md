@@ -42,8 +42,22 @@
 </div>
 
 <div align="center">
-<img src="./assets/profile-work.svg" width="100%" alt="Animated selected work section" />
+
+<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR" title="Open the private Custom EPR / CMR repository">
+  <img src="./assets/profile-work.svg" width="100%" alt="CUSTOM EPR / CMR — private repository. Click to open the project on GitHub." />
+</a>
+
+**<a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR">CUSTOM EPR / CMR — OPEN PROJECT</a>**
+
 </div>
+
+### 🔒 Private repository — access restricted
+
+**Custom EPR / CMR** is maintained as a private GitHub repository. Its source code, internal project files, development history and implementation details are not publicly accessible. The repository is intentionally restricted to the owner and explicitly authorized collaborators.
+
+Click the project banner above to open its GitHub repository. If you have been granted access and are signed in with the correct GitHub account, you can view the project files and its development history. If you are not an authorized collaborator, GitHub will show an access restriction; the link does not make the repository public and does not grant access automatically.
+
+<sub><img src="https://img.shields.io/badge/ACCESS-PRIVATE-7C3AED?style=flat-square&logo=github&logoColor=white&labelColor=071426" alt="Private access" /> &nbsp; Source code visibility: restricted</sub>
 
 <div align="center">
 <img src="./assets/profile-activity.svg" width="100%" alt="Animated GitHub activity heading" />

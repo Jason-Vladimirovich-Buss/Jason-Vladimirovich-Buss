@@ -22,7 +22,7 @@
 
 <br/>
 
-<img src="./assets/badge-profile-views.svg" width="220" alt="Animated profile views badge" />
+<img src="./assets/badge-profile-views.svg" width="270" alt="Animated GitHub repository traffic badge: views and unique visitors over the last 14 days" />
 
 <br/><br/>
 

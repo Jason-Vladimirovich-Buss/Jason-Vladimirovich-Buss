@@ -1,34 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-<title id="title">Custom EPR / CMR — private GitHub repository</title>
-<desc id="desc">Private project with restricted access. Click the banner to open the repository on GitHub. Source code, files and development history are visible only to authorized collaborators.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
 <defs>
-<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050b18"/><stop offset=".55" stop-color="#0b1730"/><stop offset="1" stop-color="#17102c"/></linearGradient>
-<linearGradient id="glow"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
-<filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b18"/><stop offset=".55" stop-color="#0b1730"/><stop offset="1" stop-color="#17102c"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
 </defs>
-<rect width="1200" height="260" rx="18" fill="url(#bg)" stroke="#25456b"/>
-<path d="M0 250 Q300 228 624 250 T1200 240" fill="none" stroke="url(#glow)" stroke-opacity=".5" stroke-width="2"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 250 Q300 228 624 250 T1200 240;M0 240 Q300 256 624 240 T1200 250;M0 250 Q300 228 624 250 T1200 240"/></path>
-<g font-family="Arial, sans-serif">
-<text x="54" y="48" fill="#67e8f9" font-size="17" font-weight="700" letter-spacing="1.5">03  /  SELECTED WORK</text>
-<text x="54" y="98" fill="#f8fafc" font-size="29" font-weight="700" letter-spacing=".5">CUSTOM EPR / CMR</text>
-<text x="54" y="132" fill="#cbd5e1" font-size="16">Enterprise-oriented application project</text>
-<text x="54" y="157" fill="#cbd5e1" font-size="16">for digital workflows and practical software development.</text>
-<rect x="54" y="183" width="480" height="34" rx="8" fill="#0b1b34" stroke="#315477"/>
-<text x="72" y="205" fill="#67e8f9" font-size="14" font-weight="700" letter-spacing=".8">🔒  PRIVATE PROJECT  ·  RESTRICTED ACCESS</text>
-<text x="54" y="242" fill="#93c5fd" font-size="13" font-weight="700" letter-spacing="1">CLICK ANYWHERE ON THIS BANNER TO OPEN THE PROJECT  ↗</text>
+<rect x="2" y="2" width="1196" height="276" rx="20" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="54" y="48" fill="#67e8f9" font-size="17" font-weight="700" letter-spacing="2">03 / SELECTED PROJECT</text>
+<text x="54" y="104" fill="#ffffff" font-size="34" font-weight="700">CUSTOM EPR / CMR</text>
+<text x="54" y="139" fill="#cbd5e1" font-size="17">Enterprise-oriented application project</text>
+<text x="54" y="165" fill="#cbd5e1" font-size="17">Digital workflows · Software development</text>
+<rect x="54" y="190" width="510" height="42" rx="9" fill="#102442" stroke="#22d3ee" stroke-width="1.5"/>
+<text x="74" y="217" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="1">LOCKED  /  PRIVATE REPOSITORY</text>
+<text x="54" y="260" fill="#93c5fd" font-size="14" font-weight="700" letter-spacing="1.2">CLICK THIS IMAGE TO OPEN THE PROJECT ON GITHUB</text>
+<rect x="710" y="42" width="430" height="190" rx="18" fill="#0b1b34" stroke="#3b82f6" stroke-width="2"/>
+<g transform="translate(744 82)" fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="38" width="66" height="56" rx="9"/><path d="M13 38V25a20 20 0 0 1 40 0v13"/><circle cx="33" cy="63" r="5" fill="#67e8f9" stroke="none"/><path d="M33 69v12"/>
 </g>
-<g transform="translate(760 50)">
-<rect width="385" height="158" rx="16" fill="#0b1b34" stroke="#3b82f6" stroke-width="1.5"/>
-<rect x="1" y="1" width="383" height="156" rx="15" fill="none" stroke="#67e8f9" stroke-opacity=".18"/>
-<g transform="translate(27 30)" fill="none" stroke="#67e8f9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="19" width="42" height="34" rx="6"/><path d="M10 19V12a13 13 0 0 1 26 0v7"/><circle cx="23" cy="35" r="3" fill="#67e8f9" stroke="none"/><path d="M23 39v7"/>
+<text x="838" y="99" fill="#67e8f9" font-size="15" font-weight="700" letter-spacing="2">REPOSITORY STATUS</text>
+<text x="838" y="137" fill="#ffffff" font-size="27" font-weight="700">PRIVATE</text>
+<text x="838" y="166" fill="#ffffff" font-size="17" font-weight="700">ACCESS RESTRICTED</text>
+<path d="M838 183H1100" stroke="#315477"/>
+<text x="838" y="207" fill="#c084fc" font-size="14" font-weight="700">AUTHORIZED COLLABORATORS ONLY</text>
 </g>
-<text x="91" y="48" fill="#67e8f9" font-size="13" font-weight="700" letter-spacing="1.6">REPOSITORY VISIBILITY</text>
-<text x="91" y="78" fill="#f8fafc" font-size="22" font-weight="700">PRIVATE REPOSITORY</text>
-<path d="M27 101H358" stroke="#294665"/>
-<text x="27" y="124" fill="#cbd5e1" font-size="13">Source code · Project files · History</text>
-<text x="27" y="145" fill="#c084fc" font-size="12" font-weight="700">AUTHORIZED COLLABORATORS ONLY</text>
-<animate attributeName="opacity" values=".88;1;.88" dur="4.5s" repeatCount="indefinite"/>
-</g>
-<rect x="5" y="5" width="1190" height="250" rx="15" fill="none" stroke="url(#glow)" stroke-opacity=".12"><animate attributeName="stroke-opacity" values=".08;.28;.08" dur="5s" repeatCount="indefinite"/></rect>
+<rect x="8" y="8" width="1184" height="264" rx="15" fill="none" stroke="#67e8f9" stroke-opacity=".16"><animate attributeName="stroke-opacity" values=".08;.38;.08" dur="4s" repeatCount="indefinite"/></rect>
 </svg>

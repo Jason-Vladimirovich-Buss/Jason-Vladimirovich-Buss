@@ -14,8 +14,6 @@
 
 <br/>
 
-<a href="https://jason-live-profile.vercel.app/api/stats" title="Open live GitHub statistics JSON"><img src="https://img.shields.io/badge/LIVE%20API-ONLINE-22d3ee?style=for-the-badge&logo=vercel&logoColor=white" alt="Live API endpoint" /></a>
-
 <br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=900&height=55&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated profile tagline: Independent Developer. Build with purpose. Keep learning." />

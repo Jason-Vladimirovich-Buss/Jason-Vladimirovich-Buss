@@ -22,7 +22,9 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="270" alt="Animated GitHub repository traffic badge: views and unique visitors over the last 14 days" />
+<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWERS&color=22d3ee&style=flat-square" alt="GitHub profile views counter" />
+<br/><br/>
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="270" alt="Animated repository traffic badge: views and unique visitors over the last 14 days" />
 
 <br/><br/>
 

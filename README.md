@@ -6,8 +6,6 @@
 
 <div align="center">
 
-<div align="center">
-
 <table>
   <tr>
     <td align="center">
@@ -24,23 +22,7 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center"><img src="./assets/badge-profile-views.svg" width="180" alt="Animated profile views badge" /></td>
-    <td align="center"><table>
-  <tr>
-    <td align="center">
-      <img src="./assets/badge-profile-views.svg" width="180" alt="Animated profile views frame" />
-    </td>
-    <td align="center">
-      <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=22D3EE&labelColor=071426&label=PROFILE+VIEWS" alt="Profile views" />
-    </td>
-  </tr>
-</table></td>
-  </tr>
-</table>
-
-</div>
+<img src="./assets/badge-profile-views.svg" width="220" alt="Animated profile views badge" />
 
 <br/><br/>
 

@@ -10,7 +10,7 @@
 &nbsp;
 <a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=20261230-0050" width="220" height="56" alt="Live stars" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=LIVE%20PROFILE%20VIEWS&color=22d3ee&style=flat-square" width="220" height="56" alt="Live profile views — click to open profile" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://shieldcn.dev/views/user/Jason-Vladimirovich-Buss.svg?variant=branded&mode=dark&label=LIVE%20PROFILE%20VIEWS&color=22d3ee&labelTextColor=94a3b8&valueColor=f8fafc&height=56&fontSize=11&radius=12&statusDot=true&animate=pulse" width="220" height="56" alt="Live profile views — click to open profile" /></a>
 &nbsp;
 <a href="https://github.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/graphs/traffic" title="Open repository traffic analytics"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0112" width="220" height="56" alt="Live repository views — click to open traffic analytics" /></a>
 

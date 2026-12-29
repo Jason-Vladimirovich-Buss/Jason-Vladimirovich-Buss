@@ -4,28 +4,54 @@
 
 <br/>
 
-<!-- Compact animated live statistics — each badge opens its matching GitHub section -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=900&height=55&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated developer tagline" />
+
+<br/><br/>
+
+<!-- LIVE GITHUB STATISTICS -->
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=20261230-0030" width="150" alt="Live repositories count — click to open all repositories" /></a></td>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open GitHub projects"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=20261230-0030" width="150" alt="Live projects count — click to open projects" /></a></td>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open starred repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=20261230-0030" width="150" alt="Live stars count — click to open starred repositories" /></a></td>
-  </tr>
-  <tr>
     <td align="center" colspan="3">
-      <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWERS&color=22d3ee&style=flat-square" alt="GitHub profile views counter" />
+      <sub><b>GITHUB OVERVIEW</b> &nbsp;·&nbsp; LIVE STATISTICS</sub>
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="3">
-      <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="230" alt="Animated repository traffic badge: views and unique visitors over the last 14 days" />
+    <td align="center" width="33%">
+      <a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Explore repositories">
+        <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=20261230-0031" width="150" alt="Live repositories count — open repositories" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Explore projects">
+        <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=20261230-0031" width="150" alt="Live projects count — open projects" />
+      </a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Explore starred repositories">
+        <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=20261230-0031" width="150" alt="Live stars count — open stars" />
+      </a>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=900&height=55&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Large animated profile tagline" />
+<!-- PROFILE REACH -->
+<table>
+  <tr>
+    <td align="center" colspan="2">
+      <sub><b>PROFILE REACH</b> &nbsp;·&nbsp; VISIBILITY &amp; TRAFFIC</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWS&color=22d3ee&style=flat-square" alt="GitHub profile views counter" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0031" width="210" alt="Repository traffic views and unique visitors over the last 14 days" />
+    </td>
+  </tr>
+</table>
 
 </div>
 

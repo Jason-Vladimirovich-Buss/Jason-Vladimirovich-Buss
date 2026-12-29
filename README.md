@@ -43,7 +43,7 @@
 
 <div align="center">
 <a href="https://github.com/Jason-Vladimirovich-Buss/Custom-EPR-CMR" title="Open the private Custom EPR / CMR repository">
-  <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/profile-work.svg" width="100%" alt="CUSTOM EPR / CMR — PRIVATE REPOSITORY. Source code and project files are restricted to authorized collaborators. Click the banner to open the project on GitHub." />
+  <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/profile-work.svg" width="100%" alt="CUSTOM EPR / CMR — PRIVATE REPOSITORY — ACCESS RESTRICTED. Click the image to open the project on GitHub." />
 </a>
 </div>
 

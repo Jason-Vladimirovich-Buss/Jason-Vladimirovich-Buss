@@ -8,10 +8,10 @@ export class Counter {
   }
 
   async fetch() {
-    const views = await this.ctx.storage.transaction(async (txn) => {
-      const current = (await txn.get("views")) ?? 0;
+    const views = this.ctx.storage.transactionSync(() => {
+      const current = this.ctx.storage.kv.get("views") ?? 0;
       const next = current + 1;
-      await txn.put("views", next);
+      this.ctx.storage.kv.put("views", next);
       return next;
     });
 

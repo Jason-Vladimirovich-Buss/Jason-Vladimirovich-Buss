@@ -15,21 +15,23 @@
 
 <br/>
 
-<!-- Profile and repository statistics -->
+<!-- Compact statistics badges directly below the navigation -->
 <table>
   <tr>
-    <td align="center" valign="middle">
+    <td align="center" colspan="3">
       <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWERS&color=22d3ee&style=flat-square" alt="GitHub profile views counter" />
     </td>
-    <td align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="270" alt="Animated repository traffic badge: views and unique visitors over the last 14 days" />
+  </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="230" alt="Animated repository traffic badge: views and unique visitors over the last 14 days" />
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated profile tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=900&height=55&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Large animated profile tagline" />
 
 </div>
 

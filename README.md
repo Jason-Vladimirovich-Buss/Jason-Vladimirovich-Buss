@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss — Software Engineering" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Jason Vladimirovich Buss — animated software engineering banner" />
 
 <br/>
 
@@ -9,59 +9,34 @@
 
 <br/><br/>
 
-*Independent developer · Technology enthusiast · Lifelong learner*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated profile tagline" />
 
 </div>
 
 ---
 
-## About
-
-I'm interested in building useful software and understanding the systems behind it. I learn through practical projects, experimentation and continuous improvement — with a focus on application development, systems and security-minded engineering.
-
-## Technologies
+<div align="center">
+<img src="./assets/profile-about.svg" width="100%" alt="Animated about section" />
+</div>
 
 <div align="center">
-
+<img src="./assets/profile-tech.svg" width="100%" alt="Animated technology heading" />
 <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,tailwind,vite,php,java,cs,cpp,c&theme=dark&perline=7" alt="Programming languages and web technologies" />
-
 <br/><br/>
-
 <img src="https://skillicons.dev/icons?i=windows,linux,kali,vscode,visualstudio,git,github,bash&theme=dark&perline=8" alt="Operating systems and development tools" />
-
 </div>
 
-## Selected work
-
-**Custom EPR / CMR**  
-Enterprise-oriented application project focused on digital workflows and practical software development.
-
-<sub>Private repository</sub>
-
-**More projects and experiments**  
-Browse my repositories for other development work and technical experiments.
-
-[Explore repositories →](https://github.com/Jason-Vladimirovich-Buss?tab=repositories)
-
-## GitHub activity
+<div align="center">
+<img src="./assets/profile-work.svg" width="100%" alt="Animated selected work section" />
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories">EXPLORE REPOSITORIES</a>
+</div>
 
 <div align="center">
-
-<img src="./metrics.svg" width="100%" alt="GitHub profile metrics" />
-
+<img src="./assets/profile-activity.svg" width="100%" alt="Animated GitHub activity section" />
 </div>
 
 ---
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=620&lines=THINK+CLEARLY.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Think clearly. Build with purpose. Keep learning." />
-
-<br/><br/>
-
-<img src="./assets/profile-footer.svg" width="100%" alt="Animated profile outro" />
-
-<h2>جَيْسُون فْلَادِيمِيرُوفِيتْش بُسّ</h2>
-<sub>JASON VLADIMIROVICH BUSS</sub>
-
+<img src="./assets/profile-footer.svg" width="100%" alt="Animated profile outro with Latin and Arabic name" />
 </div>

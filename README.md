@@ -4,11 +4,11 @@
 
 <br/>
 
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://jason-live-profile.vercel.app/api/badge?type=repositories" width="220" height="56" alt="Live repositories" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://jason-live-profile.vercel.app/api/badge?type=repositories&v=live" width="220" height="56" alt="Live repositories" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open projects"><img src="https://jason-live-profile.vercel.app/api/badge?type=projects" width="220" height="56" alt="Live projects" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open projects"><img src="https://jason-live-profile.vercel.app/api/badge?type=projects&v=live" width="220" height="56" alt="Live projects" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://jason-live-profile.vercel.app/api/badge?type=stars" width="220" height="56" alt="Live stars" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://jason-live-profile.vercel.app/api/badge?type=stars&v=live" width="220" height="56" alt="Live stars" /></a>
 &nbsp;
 <a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-profile-views.svg?v=1798587563952" width="220" height="56" alt="Live profile views" /></a>
 &nbsp;

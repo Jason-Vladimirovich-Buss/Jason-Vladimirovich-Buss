@@ -4,15 +4,15 @@
 
 <br/>
 
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=69fbed964415c51d80301daa260012bfeaa594cb" width="220" height="56" alt="Live repositories" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=live" width="220" height="56" alt="Live repositories" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open projects"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=69fbed964415c51d80301daa260012bfeaa594cb" width="220" height="56" alt="Live projects" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open projects"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=live" width="220" height="56" alt="Live projects" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=69fbed964415c51d80301daa260012bfeaa594cb" width="220" height="56" alt="Live stars" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=live" width="220" height="56" alt="Live stars" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=LIVE%20PROFILE%20VIEWS&color=0b1b32&style=for-the-badge" width="220" height="56" alt="Live profile views" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-profile-views.svg?v=live" width="220" height="56" alt="Live profile views" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/graphs/traffic" title="Open repository traffic analytics"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0112" width="220" height="56" alt="Live repository views — click to open traffic analytics" /></a>
+<a href="https://github.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/graphs/traffic" title="Open repository traffic analytics"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=live" width="220" height="56" alt="Live repository views — click to open traffic analytics" /></a>
 
 <br/>
 

@@ -4,29 +4,30 @@
 
 <br/>
 
-<div align="center">
-
+<!-- Animated navigation -->
 <table>
   <tr>
-    <td align="center">
-      <a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories"><img src="./assets/badge-repositories.svg" width="220" alt="Explore repositories" /></a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects"><img src="./assets/badge-projects.svg" width="220" alt="View projects" /></a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars"><img src="./assets/badge-stars.svg" width="220" alt="Starred repositories" /></a>
-    </td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories"><img src="./assets/badge-repositories.svg" width="230" alt="Explore repositories" /></a></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects"><img src="./assets/badge-projects.svg" width="230" alt="View projects" /></a></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars"><img src="./assets/badge-stars.svg" width="230" alt="Starred repositories" /></a></td>
   </tr>
 </table>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWERS&color=22d3ee&style=flat-square" alt="GitHub profile views counter" />
-<br/><br/>
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="270" alt="Animated repository traffic badge: views and unique visitors over the last 14 days" />
+<!-- Profile and repository statistics -->
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWERS&color=22d3ee&style=flat-square" alt="GitHub profile views counter" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg" width="270" alt="Animated repository traffic badge: views and unique visitors over the last 14 days" />
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated profile tagline" />
 

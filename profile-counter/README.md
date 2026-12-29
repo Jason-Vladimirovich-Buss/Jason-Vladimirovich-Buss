@@ -29,6 +29,17 @@ A Cloudflare account is required for hosting this endpoint. GitHub Pro does not 
 
 The first deployment creates the Durable Object storage automatically through the migration in `wrangler.jsonc`.
 
+## Optional: deploy automatically from GitHub Actions
+
+The repository includes `.github/workflows/deploy-profile-counter.yml`. To enable it:
+
+1. In Cloudflare, create an API token with permission to deploy Workers and manage Durable Objects for the account.
+2. In the GitHub repository, open **Settings → Secrets and variables → Actions → New repository secret**.
+3. Name the secret `CLOUDFLARE_API_TOKEN` and paste the token.
+4. Run **Actions → Deploy profile views counter → Run workflow**, or push a change under `profile-counter/`.
+
+The first deployment provisions the Durable Object migration. Keep the token secret; never commit it to the repository.
+
 ## Connect it to the profile README
 
 Replace the existing local profile-views image in the root `README.md` with:

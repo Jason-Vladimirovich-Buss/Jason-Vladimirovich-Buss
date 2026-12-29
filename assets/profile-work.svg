@@ -7,4 +7,16 @@
 <rect width="1200" height="240" rx="18" fill="url(#bg)" stroke="#25456b"/>
 <path d="M0 232 Q300 210 624 232 T1200 222" fill="none" stroke="url(#glow)" stroke-opacity=".45" stroke-width="2"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 232 Q300 210 624 232 T1200 222;M0 222 Q300 238 624 222 T1200 232;M0 232 Q300 210 624 232 T1200 222"/></path>
 <g><text x="54" y="52" fill="#67e8f9" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing=".4">03  /  SELECTED WORK<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="fill" values="#67e8f9;#67e8f9;#67e8f9" dur="8s" begin="0s" repeatCount="indefinite"/></text><text x="54" y="104" fill="#f8fafc" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing=".4">CUSTOM EPR / CMR<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="fill" values="#f8fafc;#67e8f9;#f8fafc" dur="8s" begin="0.3s" repeatCount="indefinite"/></text><text x="54" y="140" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="500" letter-spacing=".4">Enterprise-oriented application project focused on digital workflows<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="fill" values="#e2e8f0;#67e8f9;#e2e8f0" dur="8s" begin="0.6s" repeatCount="indefinite"/></text><text x="54" y="168" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="500" letter-spacing=".4">and practical software development.<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="fill" values="#e2e8f0;#67e8f9;#e2e8f0" dur="8s" begin="0.9s" repeatCount="indefinite"/></text><text x="54" y="211" fill="#93c5fd" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing=".4">MORE PROJECTS  /  EXPERIMENTS  /  REPOSITORIES<animate attributeName="opacity" values=".72;1;.72" dur="4.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="fill" values="#93c5fd;#67e8f9;#93c5fd" dur="8s" begin="1.2s" repeatCount="indefinite"/></text></g>
+<g transform="translate(860 82)">
+  <rect x="0" y="0" width="286" height="76" rx="14" fill="#0b1b34" stroke="#3b82f6" stroke-opacity=".8"/>
+  <g transform="translate(22 21)" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="14" width="30" height="24" rx="5"/>
+    <path d="M8 14V9a9 9 0 0 1 18 0v5"/>
+    <circle cx="17" cy="25" r="2" fill="#67e8f9" stroke="none"/>
+    <path d="M17 27v5"/>
+  </g>
+  <text x="70" y="34" fill="#67e8f9" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">REPOSITORY STATUS</text>
+  <text x="70" y="56" fill="#f8fafc" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing=".5">PRIVATE REPOSITORY</text>
+  <animate attributeName="opacity" values=".82;1;.82" dur="4.5s" repeatCount="indefinite"/>
+</g>
 </svg>

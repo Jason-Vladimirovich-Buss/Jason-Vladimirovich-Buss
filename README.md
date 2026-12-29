@@ -7,9 +7,9 @@
 <!-- Compact animated live statistics — each badge opens its matching GitHub section -->
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=live" width="150" alt="Live repositories count — click to open all repositories" /></a></td>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open GitHub projects"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=live" width="150" alt="Live projects count — click to open projects" /></a></td>
-    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open starred repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=live" width="150" alt="Live stars count — click to open starred repositories" /></a></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=20261230-0030" width="150" alt="Live repositories count — click to open all repositories" /></a></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open GitHub projects"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=20261230-0030" width="150" alt="Live projects count — click to open projects" /></a></td>
+    <td align="center"><a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open starred repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=20261230-0030" width="150" alt="Live stars count — click to open starred repositories" /></a></td>
   </tr>
   <tr>
     <td align="center" colspan="3">

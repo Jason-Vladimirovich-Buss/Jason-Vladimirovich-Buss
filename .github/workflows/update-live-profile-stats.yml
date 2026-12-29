@@ -79,7 +79,7 @@ jobs:
               });
               if (!badgeResponse.ok) throw new Error(`Komarev returned HTTP ${badgeResponse.status}`);
               const badgeSvg = await badgeResponse.text();
-              const numbers = [...badgeSvg.matchAll(/<text[^>]*>\\s*([0-9][0-9,]*)\\s*<\\/text>/g)].map(match => match[1].replaceAll(',', ''));
+              const numbers = [...badgeSvg.matchAll(/<text[^>]*>\s*([0-9][0-9,]*)\s*<\/text>/g)].map(match => match[1].replaceAll(',', ''));
               if (!numbers.length) throw new Error('No numeric profile-view count found in counter SVG');
               profileViews = Number(numbers[numbers.length - 1]).toLocaleString('en-US');
             } catch (error) {

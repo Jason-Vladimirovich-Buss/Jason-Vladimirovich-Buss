@@ -40,8 +40,8 @@
 <div align="center">
 <img src="./assets/profile-activity.svg" width="100%" alt="Animated GitHub activity heading" />
 
-<a href="https://github.com/Jason-Vladimirovich-Buss">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jason-Vladimirovich-Buss&bg_color=050b18&color=cbd5e1&line=22d3ee&point=c084fc&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" width="100%" alt="Live GitHub contribution activity graph" />
+<a href="https://jason-live-profile.vercel.app/api/telemetry" title="Open live GitHub telemetry data">
+  <img src="https://jason-live-profile.vercel.app/api/telemetry-badge" width="100%" alt="Live GitHub telemetry: contributions, commits, pull requests, issues, activity and programming languages" />
 </a>
 </div>
 

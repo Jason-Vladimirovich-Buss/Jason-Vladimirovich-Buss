@@ -4,35 +4,15 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=900&height=55&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated developer tagline" />
-
-<br/><br/>
-
-<sub><b>● LIVE GITHUB DATA</b> &nbsp; · &nbsp; AUTOMATICALLY UPDATED EVERY 5 MINUTES</sub>
-
-<br/><br/>
-
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories">
-  <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=20261230-0042" width="150" alt="LIVE OUTPUT — repository count, automatically refreshed" />
-</a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories" title="Open repositories"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-repositories.svg?v=20261230-0050" width="150" alt="Live repositories" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open projects">
-  <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=20261230-0042" width="150" alt="LIVE OUTPUT — project count, automatically refreshed" />
-</a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open projects"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-projects.svg?v=20261230-0050" width="150" alt="Live projects" /></a>
 &nbsp;
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars">
-  <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=20261230-0042" width="150" alt="LIVE OUTPUT — star count, automatically refreshed" />
-</a>
-
-<br/><br/>
-
-<sub><b>LIVE PROFILE REACH</b></sub>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWS&color=22d3ee&style=flat-square" alt="Live profile view counter" />
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=20261230-0050" width="150" alt="Live stars" /></a>
 &nbsp;
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0042" width="210" alt="Live repository traffic views and unique visitors, last 14 days" />
+<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWS&color=22d3ee&style=flat-square" alt="Profile views" />
+&nbsp;
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0050" width="210" alt="Repository traffic" />
 
 </div>
 

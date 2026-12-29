@@ -14,6 +14,10 @@
 &nbsp;
 <a href="https://github.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/graphs/traffic" title="Open repository traffic analytics"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0112" width="220" height="56" alt="Live repository views — click to open traffic analytics" /></a>
 
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=900&height=55&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated profile tagline: Independent Developer. Build with purpose. Keep learning." />
+
 </div>
 
 ---

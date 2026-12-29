@@ -95,6 +95,7 @@ jobs:
               const numbers = [...badgeSvg.matchAll(/<text[^>]*>\s*([0-9][0-9,]*)\s*<\/text>/g)].map(match => match[1].replaceAll(',', ''));
               if (!numbers.length) throw new Error('No numeric profile-view count found in counter SVG');
               profileViews = Number(numbers[numbers.length - 1]).toLocaleString('en-US');
+            console.log(`Komarev profile views returned: ${profileViews}`);
             } catch (error) {
               console.warn(`Profile views unavailable; keeping previous badge value: ${error.message}`);
             }
@@ -120,12 +121,10 @@ jobs:
 
       - name: Commit updated statistics
         run: |
-          if git diff --quiet -- assets/badge-live-repositories.svg assets/badge-live-projects.svg assets/badge-live-stars.svg assets/badge-live-profile-views.svg; then
-            echo "Live statistics are already up to date."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Change the image URL every run so GitHub's image proxy cannot keep
+          # serving an old cached profile-view badge.
           node <<'NODE'
           const fs = require('node:fs');
           const file = 'README.md';
@@ -133,6 +132,10 @@ jobs:
           readme = readme.replace(/(assets\/badge-live-profile-views\.svg\?v=)[^"&]*/, '$1' + Date.now());
           fs.writeFileSync(file, readme);
           NODE
+          if git diff --quiet -- README.md assets/badge-live-repositories.svg assets/badge-live-projects.svg assets/badge-live-stars.svg assets/badge-live-profile-views.svg; then
+            echo "Live statistics and badge URL are already up to date."
+            exit 0
+          fi
           git add README.md assets/badge-live-repositories.svg assets/badge-live-projects.svg assets/badge-live-stars.svg assets/badge-live-profile-views.svg
           git commit -m "Update live profile statistics"
           # Rebase on any README/workflow commits made while the stats were fetched.

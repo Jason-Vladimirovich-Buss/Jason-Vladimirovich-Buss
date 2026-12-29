@@ -4,8 +4,22 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=flat-square&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
-<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-0b1220?style=flat-square&logo=github&logoColor=67e8f9" alt="Explore repositories" /></a>
+<div align="center">
+
+<a href="https://github.com/Jason-Vladimirovich-Buss">
+  <img src="https://img.shields.io/badge/PROFILE-OVERVIEW-22D3EE?style=for-the-badge&logo=github&logoColor=67E8F9&labelColor=071426" alt="Profile overview" />
+</a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=repositories">
+  <img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-3B82F6?style=for-the-badge&logo=github&logoColor=BFDBFE&labelColor=071426" alt="Explore repositories" />
+</a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects">
+  <img src="https://img.shields.io/badge/PROJECTS-VIEW-C084FC?style=for-the-badge&logo=github&logoColor=E9D5FF&labelColor=071426" alt="View projects" />
+</a>
+<a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars">
+  <img src="https://img.shields.io/badge/STARS-COLLECTION-818CF8?style=for-the-badge&logo=github&logoColor=E0E7FF&labelColor=071426" alt="Starred repositories" />
+</a>
+<br/>
+<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&style=for-the-badge&color=22D3EE&labelColor=071426&label=PROFILE+VIEWS" alt="Profile views" />
 
 <br/><br/>
 

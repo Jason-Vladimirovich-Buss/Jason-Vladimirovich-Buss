@@ -10,9 +10,9 @@
 &nbsp;
 <a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-live-stars.svg?v=20261230-0050" width="150" alt="Live stars" /></a>
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=PROFILE%20VIEWS&color=22d3ee&style=flat-square" alt="Profile views" />
+<a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://komarev.com/ghpvc/?username=Jason-Vladimirovich-Buss&label=LIVE%20PROFILE%20VIEWS&color=22d3ee&style=flat-square" alt="Live profile views — click to open profile" /></a>
 &nbsp;
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0050" width="210" alt="Repository traffic" />
+<a href="https://github.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/graphs/traffic" title="Open repository traffic analytics"><img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/badge-profile-views.svg?v=20261230-0112" width="210" alt="Live repository views — click to open traffic analytics" /></a>
 
 </div>
 

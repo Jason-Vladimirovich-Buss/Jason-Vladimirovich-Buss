@@ -126,4 +126,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/badge-live-repositories.svg assets/badge-live-projects.svg assets/badge-live-stars.svg assets/badge-live-profile-views.svg
           git commit -m "Update live profile statistics"
+          # Rebase on any README/workflow commits made while the stats were fetched.
+          git pull --rebase origin "${GITHUB_REF_NAME:-main}"
           git push

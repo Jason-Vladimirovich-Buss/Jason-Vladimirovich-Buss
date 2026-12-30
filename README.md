@@ -28,9 +28,22 @@
 
 <div align="center">
 <img src="./assets/profile-tech.svg" width="100%" alt="Animated technology heading" />
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,tailwind,vite,php,java,cs,cpp,c&theme=dark&perline=7" alt="Programming languages and web technologies" />
+<img src="./assets/img/python.svg" width="48" height="48" alt="python" />
+<img src="./assets/img/javascript.svg" width="48" height="48" alt="javascript" />
+<img src="./assets/img/typescript.svg" width="48" height="48" alt="typescript" />
+<img src="./assets/img/html5.svg" width="48" height="48" alt="html5" />
+<img src="./assets/img/css3.svg" width="48" height="48" alt="css3" />
+<img src="./assets/img/reactjs.svg" width="48" height="48" alt="reactjs" />
+<img src="./assets/img/nodejs.svg" width="48" height="48" alt="nodejs" />
+<img src="./assets/img/tailwindcss.svg" width="48" height="48" alt="tailwindcss" />
+<img src="./assets/img/vitejs.svg" width="48" height="48" alt="vitejs" />
+<img src="./assets/img/php.svg" width="48" height="48" alt="php" />
+<img src="./assets/img/java.svg" width="48" height="48" alt="java" />
+<img src="./assets/img/csharp.svg" width="48" height="48" alt="csharp" />
+<img src="./assets/img/c++.svg" width="48" height="48" alt="c++" />
+<img src="./assets/img/c.svg" width="48" height="48" alt="c" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=windows,linux,kali,vscode,visualstudio,git,github,bash&theme=dark&perline=8" alt="Operating systems and development tools" />
+<img src="./assets/img/animated-tools.svg" width="100%" alt="Animated development tools and operating systems" />
 </div>
 
 <div align="center">

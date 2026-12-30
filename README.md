@@ -45,6 +45,14 @@
 <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="64" height="64" alt="c++" />
 <img src="./assets/img/rust.svg" width="64" height="64" alt="rust" />
 <img src="./assets/img/c.svg" width="64" height="64" alt="c" />
+
+<img src="./assets/img/plpgsql.svg" width="64" height="64" alt="plpgsql" />
+<img src="./assets/img/shell.svg" width="64" height="64" alt="shell" />
+<img src="./assets/img/powershell.svg" width="64" height="64" alt="powershell" />
+<img src="./assets/img/innosetup.svg" width="64" height="64" alt="inno setup" />
+<img src="./assets/img/dockerfile.svg" width="64" height="64" alt="dockerfile" />
+<img src="./assets/img/nsis.svg" width="64" height="64" alt="nsis" />
+<img src="./assets/img/batchfile.svg" width="64" height="64" alt="batchfile" />
 <br/><br/>
 <img src="./assets/img/windows.svg" width="64" height="64" alt="windows" />
 <img src="./assets/img/linux.svg" width="64" height="64" alt="linux" />

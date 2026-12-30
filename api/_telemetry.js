@@ -30,8 +30,9 @@ export async function fetchTelemetry() {
   const to = new Date();
   const from = new Date(to.getTime() - 365 * 24 * 60 * 60 * 1000);
   const query = `
-    query($login: String!, $from: DateTime!, $to: DateTime!) {
+    query($login: String!, $from: DateTime!, $to: DateTime!, $userId: ID!) {
       user(login: $login) {
+        id
         contributionsCollection(from: $from, to: $to) {
           totalCommitContributions
           totalIssueContributions
@@ -53,6 +54,13 @@ export async function fetchTelemetry() {
           totalCount
           nodes {
             isPrivate
+            defaultBranchRef {
+              target {
+                ... on Commit {
+                  history(author: { id: $userId }, first: 0) { totalCount }
+                }
+              }
+            }
             languages(first: 8, orderBy: { field: SIZE, direction: DESC }) {
               edges {
                 size
@@ -65,6 +73,7 @@ export async function fetchTelemetry() {
     }`;
   const user = await githubGraphQL(query, {
     login: USERNAME,
+    userId: "MDQ6VXNlcjEwNjE5ODc2Nw==",
     from: isoDate(from),
     to: isoDate(to)
   });
@@ -76,9 +85,11 @@ export async function fetchTelemetry() {
   const languages = new Map();
   let privateRepositories = 0;
   let publicRepositories = 0;
+  let allOwnedRepoCommits = 0;
   for (const repository of user.repositories.nodes) {
     if (repository.isPrivate) privateRepositories++;
     else publicRepositories++;
+    allOwnedRepoCommits += repository.defaultBranchRef?.target?.history?.totalCount || 0;
     for (const edge of repository.languages.edges) {
       const current = languages.get(edge.node.name) || { name: edge.node.name, color: edge.node.color, bytes: 0 };
       current.bytes += edge.size;
@@ -90,7 +101,9 @@ export async function fetchTelemetry() {
     username: USERNAME,
     period: "last 365 days",
     totalContributions: collection.contributionCalendar.totalContributions,
-    commits: collection.totalCommitContributions,
+    commits: allOwnedRepoCommits,
+    commitsLast365Days: collection.totalCommitContributions,
+    commitsScope: "authored commits on default branches of owned repositories",
     issues: collection.totalIssueContributions,
     pullRequests: collection.totalPullRequestContributions,
     reviews: collection.totalPullRequestReviewContributions,

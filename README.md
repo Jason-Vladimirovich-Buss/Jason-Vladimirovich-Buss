@@ -11,9 +11,7 @@
 <a href="https://github.com/Jason-Vladimirovich-Buss?tab=projects" title="Open projects"><img src="https://jason-live-profile.vercel.app/api/badge?type=projects" width="220" height="56" alt="Live projects" /></a>
 &nbsp;
 <a href="https://github.com/Jason-Vladimirovich-Buss?tab=stars" title="Open stars"><img src="https://jason-live-profile.vercel.app/api/badge?type=stars" width="220" height="56" alt="Live stars" /></a>
-
-<br/><br/>
-
+&nbsp;
 <a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://jason-live-profile.vercel.app/api/profile-views" width="220" height="56" alt="Live GitHub profile views" /></a>
 
 <br/>

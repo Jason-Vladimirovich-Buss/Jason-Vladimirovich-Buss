@@ -1,4 +1,5 @@
-<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.88;1" dur="2.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.8s" repeatCount="indefinite"/>
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>@keyframes logo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}@keyframes logo-breathe{0%,100%{opacity:1}50%{opacity:.94}}.logo-motion{transform-box:fill-box;transform-origin:center;animation:logo-float 3.8s ease-in-out infinite,logo-breathe 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.logo-motion{animation:none}}</style><g class="logo-motion"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.88;1" dur="2.4s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.8s" repeatCount="indefinite"/>
 <g clip-path="url(#clip0_33_891)">
 <path d="M196 0H60C26.8629 0 0 26.8629 0 60V196C0 229.137 26.8629 256 60 256H196C229.137 256 256 229.137 256 196V60C256 26.8629 229.137 0 196 0Z" fill="#242938"/>
 <g clip-path="url(#clip1_33_891)">
@@ -22,4 +23,4 @@
 <rect width="200" height="200" fill="white" transform="translate(28 28)"/>
 </clipPath>
 </defs>
-</g></g></svg>
+</g></g></g></svg>

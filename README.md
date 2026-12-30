@@ -28,6 +28,7 @@
 
 <div align="center">
 <img src="./assets/profile-tech.svg" width="100%" alt="Animated technology heading" />
+<h3>CORE TECHNOLOGY STACK</h3>
 <img src="./assets/img/python.svg" width="64" height="64" alt="python" />
 <img src="./assets/img/javascript.svg" width="64" height="64" alt="javascript" />
 <img src="./assets/img/typescript.svg" width="64" height="64" alt="typescript" />
@@ -45,6 +46,8 @@
 <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="64" height="64" alt="c++" />
 <img src="./assets/img/rust.svg" width="64" height="64" alt="rust" />
 <img src="./assets/img/c.svg" width="64" height="64" alt="c" />
+
+<h3>ADDITIONAL REPOSITORY LANGUAGES &amp; BUILD FORMATS</h3>
 
 <img src="./assets/img/plpgsql.svg" width="64" height="64" alt="plpgsql" />
 <img src="./assets/img/shell.svg" width="64" height="64" alt="shell" />

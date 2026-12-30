@@ -28,31 +28,31 @@
 
 <div align="center">
 <img src="./assets/profile-tech.svg" width="100%" alt="Animated technology heading" />
-<img src="./assets/img/python.svg" width="68" height="68" alt="python" />
-<img src="./assets/img/javascript.svg" width="68" height="68" alt="javascript" />
-<img src="./assets/img/typescript.svg" width="68" height="68" alt="typescript" />
-<img src="./assets/img/html5.svg" width="68" height="68" alt="html5" />
-<img src="./assets/img/css3.svg" width="68" height="68" alt="css3" />
-<img src="./assets/img/reactjs.svg" width="68" height="68" alt="reactjs" />
+<img src="./assets/img/python.svg" width="64" height="64" alt="python" />
+<img src="./assets/img/javascript.svg" width="64" height="64" alt="javascript" />
+<img src="./assets/img/typescript.svg" width="64" height="64" alt="typescript" />
+<img src="./assets/img/html5.svg" width="64" height="64" alt="html5" />
+<img src="./assets/img/css3.svg" width="64" height="64" alt="css3" />
+<img src="./assets/img/reactjs.svg" width="64" height="64" alt="reactjs" />
 <br/>
 
-<img src="./assets/img/nodejs.svg" width="68" height="68" alt="nodejs" />
-<img src="./assets/img/tailwindcss.svg" width="68" height="68" alt="tailwindcss" />
-<img src="./assets/img/vitejs.svg" width="68" height="68" alt="vitejs" />
-<img src="./assets/img/php.svg" width="68" height="68" alt="php" />
-<img src="./assets/img/java.svg" width="68" height="68" alt="java" />
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c-sharp.svg" width="68" height="68" alt="csharp" />
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="68" height="68" alt="c++" />
-<img src="./assets/img/c.svg" width="68" height="68" alt="c" />
+<img src="./assets/img/nodejs.svg" width="64" height="64" alt="nodejs" />
+<img src="./assets/img/tailwindcss.svg" width="64" height="64" alt="tailwindcss" />
+<img src="./assets/img/vitejs.svg" width="64" height="64" alt="vitejs" />
+<img src="./assets/img/php.svg" width="64" height="64" alt="php" />
+<img src="./assets/img/java.svg" width="64" height="64" alt="java" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c-sharp.svg" width="64" height="64" alt="csharp" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="64" height="64" alt="c++" />
+<img src="./assets/img/c.svg" width="64" height="64" alt="c" />
 <br/><br/>
-<img src="./assets/img/windows.svg" width="68" height="68" alt="windows" />
-<img src="./assets/img/linux.svg" width="68" height="68" alt="linux" />
-<img src="./assets/img/kali.svg" width="68" height="68" alt="kali" />
-<img src="./assets/img/vscode.svg" width="68" height="68" alt="vscode" />
-<img src="./assets/img/visualstudio.svg" width="68" height="68" alt="visualstudio" />
-<img src="./assets/img/git.svg" width="68" height="68" alt="git" />
-<img src="./assets/img/github.svg" width="68" height="68" alt="github" />
-<img src="./assets/img/bash.svg" width="68" height="68" alt="bash" />
+<img src="./assets/img/windows.svg" width="64" height="64" alt="windows" />
+<img src="./assets/img/linux.svg" width="64" height="64" alt="linux" />
+<img src="./assets/img/kali.svg" width="64" height="64" alt="kali" />
+<img src="./assets/img/vscode.svg" width="64" height="64" alt="vscode" />
+<img src="./assets/img/visualstudio.svg" width="64" height="64" alt="visualstudio" />
+<img src="./assets/img/git.svg" width="64" height="64" alt="git" />
+<img src="./assets/img/github.svg" width="64" height="64" alt="github" />
+<img src="./assets/img/bash.svg" width="64" height="64" alt="bash" />
 </div>
 
 <div align="center">

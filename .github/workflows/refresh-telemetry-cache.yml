@@ -39,7 +39,6 @@ jobs:
           image_count = 0
 
           def refresh_tag(match):
-              nonlocal_dummy = None
               tag = match.group(0)
 
               def refresh_src(src_match):
@@ -50,7 +49,7 @@ jobs:
                   url = re.sub(r"([?&])v=[^&#\s\"']+", "", url)
                   url = url.rstrip("?&")
                   separator = "&" if "?" in url else "?"
-                  return src_match.group(1) + url + separator + "v=" + cache_key + src_match.group(3)
+                  return src_match.group(1) + src_match.group(2) + url + separator + "v=" + cache_key + src_match.group(2)
 
               return re.sub(r'(\bsrc\s*=\s*)(["\'])(.*?)\2', refresh_src, tag, flags=re.IGNORECASE)
 

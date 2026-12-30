@@ -39,8 +39,8 @@
 <img src="./assets/img/vitejs.svg" width="48" height="48" alt="vitejs" />
 <img src="./assets/img/php.svg" width="48" height="48" alt="php" />
 <img src="./assets/img/java.svg" width="48" height="48" alt="java" />
-<img src="./assets/img/csharp.svg" width="48" height="48" alt="csharp" />
-<img src="./assets/img/cpp.svg" width="48" height="48" alt="c++" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/csharp.svg" width="48" height="48" alt="csharp" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="48" height="48" alt="c++" />
 <img src="./assets/img/c.svg" width="48" height="48" alt="c" />
 <br/><br/>
 <img src="./assets/img/windows.svg" width="48" height="48" alt="windows" />

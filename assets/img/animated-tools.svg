@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-label="Animated development tools: Windows, Linux, Kali Linux, VS Code, Visual Studio, Git, GitHub and Bash">
+<animate attributeName="opacity" values="0.88;1;0.88" dur="4s" repeatCount="indefinite"/>
+<defs><linearGradient id="g"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="110" rx="18" fill="#070d1d" stroke="#25456b"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+<g><rect x="18" y="27" width="136" height="58" rx="12" fill="#0b1b35" stroke="#22d3ee"/><circle cx="36" cy="45" r="4" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle><text x="86" y="62" fill="#e2e8f0">WINDOWS</text></g>
+<g><rect x="164" y="27" width="136" height="58" rx="12" fill="#0b1b35" stroke="#3b82f6"/><circle cx="182" cy="45" r="4" fill="#3b82f6"><animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/></circle><text x="232" y="62" fill="#e2e8f0">LINUX</text></g>
+<g><rect x="310" y="27" width="136" height="58" rx="12" fill="#0b1b35" stroke="#818cf8"/><circle cx="328" cy="45" r="4" fill="#818cf8"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle><text x="378" y="62" fill="#e2e8f0">KALI</text></g>
+<g><rect x="456" y="27" width="136" height="58" rx="12" fill="#0b1b35" stroke="#22d3ee"/><circle cx="474" cy="45" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;.2;1" dur="1.7s" repeatCount="indefinite"/></circle><text x="524" y="62" fill="#e2e8f0">VS CODE</text></g>
+<g><rect x="602" y="27" width="136" height="58" rx="12" fill="#0b1b35" stroke="#3b82f6"/><circle cx="620" cy="45" r="4" fill="#3b82f6"><animate attributeName="opacity" values=".2;1;.2" dur="2.1s" repeatCount="indefinite"/></circle><text x="670" y="62" fill="#e2e8f0">VISUAL STUDIO</text></g>
+<g><rect x="748" y="27" width="136" height="58" rx="12" fill="#0b1b35" stroke="#818cf8"/><circle cx="766" cy="45" r="4" fill="#818cf8"><animate attributeName="opacity" values="1;.2;1" dur="1.9s" repeatCount="indefinite"/></circle><text x="816" y="62" fill="#e2e8f0">GIT</text></g>
+<g><rect x="894" y="27" width="136" height="58" rx="12" fill="#0b1b35" stroke="#22d3ee"/><circle cx="912" cy="45" r="4" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="2.3s" repeatCount="indefinite"/></circle><text x="962" y="62" fill="#e2e8f0">GITHUB</text></g>
+<g><rect x="1040" y="27" width="142" height="58" rx="12" fill="#0b1b35" stroke="#c084fc"/><circle cx="1058" cy="45" r="4" fill="#c084fc"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="1112" y="62" fill="#e2e8f0">BASH</text></g>
+</g>
+<path d="M22 98H1178" stroke="url(#g)" stroke-width="2" stroke-dasharray="70 1080"><animate attributeName="stroke-dashoffset" from="0" to="-1150" dur="6s" repeatCount="indefinite"/></path>
+</svg>

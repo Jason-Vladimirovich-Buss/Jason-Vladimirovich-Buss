@@ -39,7 +39,7 @@
 <img src="./assets/img/typescript.svg" width="64" height="64" alt="typescript" />
 <img src="./assets/img/php.svg" width="64" height="64" alt="php" />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/img/html5.svg" width="64" height="64" alt="html5" />
 <img src="./assets/img/css3.svg" width="64" height="64" alt="css3" />
@@ -48,7 +48,7 @@
 <img src="./assets/img/nodejs.svg" width="64" height="64" alt="nodejs" />
 <img src="./assets/img/vitejs.svg" width="64" height="64" alt="vitejs" />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/img/plpgsql.svg" width="64" height="64" alt="plpgsql" />
 <img src="./assets/img/shell.svg" width="64" height="64" alt="shell" />
@@ -59,7 +59,7 @@
 <img src="./assets/img/innosetup.svg" width="64" height="64" alt="inno setup" />
 <img src="./assets/img/nsis.svg" width="64" height="64" alt="nsis" />
 
-<br/><br/>
+<br/>
 
 <img src="./assets/img/windows.svg" width="64" height="64" alt="windows" />
 <img src="./assets/img/linux.svg" width="64" height="64" alt="linux" />

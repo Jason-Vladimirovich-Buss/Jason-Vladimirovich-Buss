@@ -39,23 +39,27 @@
 <img src="./assets/img/typescript.svg" width="64" height="64" alt="typescript" />
 <img src="./assets/img/php.svg" width="64" height="64" alt="php" />
 
+<br/><br/>
+
 <img src="./assets/img/html5.svg" width="64" height="64" alt="html5" />
 <img src="./assets/img/css3.svg" width="64" height="64" alt="css3" />
 <img src="./assets/img/tailwindcss.svg" width="64" height="64" alt="tailwindcss" />
-
 <img src="./assets/img/reactjs.svg" width="64" height="64" alt="reactjs" />
 <img src="./assets/img/nodejs.svg" width="64" height="64" alt="nodejs" />
 <img src="./assets/img/vitejs.svg" width="64" height="64" alt="vitejs" />
+
+<br/><br/>
 
 <img src="./assets/img/plpgsql.svg" width="64" height="64" alt="plpgsql" />
 <img src="./assets/img/shell.svg" width="64" height="64" alt="shell" />
 <img src="./assets/img/powershell.svg" width="64" height="64" alt="powershell" />
 <img src="./assets/img/batchfile.svg" width="64" height="64" alt="batchfile" />
 <img src="./assets/img/bash.svg" width="64" height="64" alt="bash" />
-
 <img src="./assets/img/dockerfile.svg" width="64" height="64" alt="dockerfile" />
 <img src="./assets/img/innosetup.svg" width="64" height="64" alt="inno setup" />
 <img src="./assets/img/nsis.svg" width="64" height="64" alt="nsis" />
+
+<br/><br/>
 
 <img src="./assets/img/windows.svg" width="64" height="64" alt="windows" />
 <img src="./assets/img/linux.svg" width="64" height="64" alt="linux" />

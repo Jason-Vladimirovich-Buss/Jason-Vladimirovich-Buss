@@ -28,35 +28,45 @@
 
 <div align="center">
 <img src="./assets/profile-tech.svg" width="100%" alt="Animated technology heading" />
+
 <h3>CORE TECHNOLOGY STACK</h3>
+
+<h4>PROGRAMMING LANGUAGES</h4>
 <img src="./assets/img/python.svg" width="64" height="64" alt="python" />
+<img src="./assets/img/java.svg" width="64" height="64" alt="java" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c.svg" width="64" height="64" alt="c" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="64" height="64" alt="c++" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c-sharp.svg" width="64" height="64" alt="csharp" />
+<img src="./assets/img/rust.svg" width="64" height="64" alt="rust" />
 <img src="./assets/img/javascript.svg" width="64" height="64" alt="javascript" />
 <img src="./assets/img/typescript.svg" width="64" height="64" alt="typescript" />
+<img src="./assets/img/php.svg" width="64" height="64" alt="php" />
+
+<h4>WEB TECHNOLOGIES</h4>
 <img src="./assets/img/html5.svg" width="64" height="64" alt="html5" />
 <img src="./assets/img/css3.svg" width="64" height="64" alt="css3" />
-<img src="./assets/img/reactjs.svg" width="64" height="64" alt="reactjs" />
-<br/>
-
-<img src="./assets/img/nodejs.svg" width="64" height="64" alt="nodejs" />
 <img src="./assets/img/tailwindcss.svg" width="64" height="64" alt="tailwindcss" />
+
+<h4>FRAMEWORKS &amp; RUNTIMES</h4>
+<img src="./assets/img/reactjs.svg" width="64" height="64" alt="reactjs" />
+<img src="./assets/img/nodejs.svg" width="64" height="64" alt="nodejs" />
 <img src="./assets/img/vitejs.svg" width="64" height="64" alt="vitejs" />
-<img src="./assets/img/php.svg" width="64" height="64" alt="php" />
-<img src="./assets/img/java.svg" width="64" height="64" alt="java" />
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c-sharp.svg" width="64" height="64" alt="csharp" />
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="64" height="64" alt="c++" />
-<img src="./assets/img/rust.svg" width="64" height="64" alt="rust" />
-<img src="./assets/img/c.svg" width="64" height="64" alt="c" />
 
 <h3>ADDITIONAL REPOSITORY LANGUAGES &amp; BUILD FORMATS</h3>
 
+<h4>DATABASE &amp; SCRIPTING LANGUAGES</h4>
 <img src="./assets/img/plpgsql.svg" width="64" height="64" alt="plpgsql" />
 <img src="./assets/img/shell.svg" width="64" height="64" alt="shell" />
 <img src="./assets/img/powershell.svg" width="64" height="64" alt="powershell" />
-<img src="./assets/img/innosetup.svg" width="64" height="64" alt="inno setup" />
-<img src="./assets/img/dockerfile.svg" width="64" height="64" alt="dockerfile" />
-<img src="./assets/img/nsis.svg" width="64" height="64" alt="nsis" />
 <img src="./assets/img/batchfile.svg" width="64" height="64" alt="batchfile" />
-<br/><br/>
+<img src="./assets/img/bash.svg" width="64" height="64" alt="bash" />
+
+<h4>BUILD, CONTAINER &amp; INSTALLER FORMATS</h4>
+<img src="./assets/img/dockerfile.svg" width="64" height="64" alt="dockerfile" />
+<img src="./assets/img/innosetup.svg" width="64" height="64" alt="inno setup" />
+<img src="./assets/img/nsis.svg" width="64" height="64" alt="nsis" />
+
+<h3>PLATFORMS &amp; DEVELOPER TOOLS</h3>
 <img src="./assets/img/windows.svg" width="64" height="64" alt="windows" />
 <img src="./assets/img/linux.svg" width="64" height="64" alt="linux" />
 <img src="./assets/img/kali.svg" width="64" height="64" alt="kali" />
@@ -64,7 +74,6 @@
 <img src="./assets/img/visualstudio.svg" width="64" height="64" alt="visualstudio" />
 <img src="./assets/img/git.svg" width="64" height="64" alt="git" />
 <img src="./assets/img/github.svg" width="64" height="64" alt="github" />
-<img src="./assets/img/bash.svg" width="64" height="64" alt="bash" />
 </div>
 
 <div align="center">

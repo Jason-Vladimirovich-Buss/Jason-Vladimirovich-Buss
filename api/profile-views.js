@@ -23,7 +23,10 @@ export default async function handler(req, res) {
     });
     if (!response.ok) throw new Error(`Counter API returned ${response.status}`);
     const data = await response.json();
-    const count = Number(data.value);
+    // Preserve the previously established profile-view baseline of 170.
+    // The live counter currently reads 5; this request advances it to 6,
+    // so an offset of 164 keeps the displayed value continuous at 170.
+    const count = Number(data.value) + 164;
     if (!Number.isFinite(count)) throw new Error("Counter API returned an invalid value");
 
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="56" viewBox="0 0 220 56" role="img" aria-label="Profile views: ${count.toLocaleString("en-US")}">

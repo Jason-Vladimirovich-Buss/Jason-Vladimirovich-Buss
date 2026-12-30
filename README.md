@@ -14,6 +14,10 @@
 
 <br/>
 
+<a href="https://github.com/Jason-Vladimirovich-Buss" title="Open GitHub profile"><img src="https://jason-live-profile.vercel.app/api/profile-views" width="220" height="56" alt="Live GitHub profile views" /></a>
+
+<br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=2400&pause=900&color=67E8F9&center=true&vCenter=true&width=900&height=55&lines=INDEPENDENT+DEVELOPER.;BUILD+WITH+PURPOSE.;KEEP+LEARNING." alt="Animated profile tagline: Independent Developer. Build with purpose. Keep learning." />
 
 </div>

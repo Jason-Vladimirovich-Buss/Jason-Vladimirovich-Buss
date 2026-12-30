@@ -22,7 +22,7 @@ export default async function handler(req, res) {
     const data = await fetchTelemetry();
     const metrics = [
       ["CONTRIBUTIONS", data.totalContributions, "#22d3ee"],
-      ["COMMITS · 365D", data.commits, "#a78bfa"],
+      ["ALL COMMITS", data.commits, "#a78bfa"],
       ["PRIVATE REPOS", data.privateRepositories, "#f472b6"],
       ["PULL REQUESTS", data.pullRequests, "#34d399"],
       ["ISSUES", data.issues, "#fbbf24"]
@@ -53,7 +53,7 @@ export default async function handler(req, res) {
       ${bars}
       <text x="390" y="190" fill="#9fb4d0" font-family="Inter,Segoe UI,Arial" font-size="10" font-weight="700" letter-spacing="1">CODE LANGUAGES</text>
       <text x="390" y="214" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial" font-size="13">${languageText}</text>
-      <text x="390" y="239" fill="#64748b" font-family="Inter,Segoe UI,Arial" font-size="10">Reviews: ${number(data.reviews)}  ·  Contributed repos: ${number(data.contributedRepositories)}  ·  Private contributions: ${number(data.privateContributions)}  ·  Public repos: ${number(data.publicRepositories)}</text>
+      <text x="390" y="239" fill="#64748b" font-family="Inter,Segoe UI,Arial" font-size="10">365D commits: ${number(data.commitsLast365Days)}  ·  Reviews: ${number(data.reviews)}  ·  Contributed repos: ${number(data.contributedRepositories)}  ·  Private contributions: ${number(data.privateContributions)}  ·  Public repos: ${number(data.publicRepositories)}</text>
       <text x="936" y="260" fill="#64748b" font-family="Inter,Segoe UI,Arial" font-size="9" text-anchor="end">UPDATED ${updated}</text>
     </svg>`;
     return res.status(200).send(svg);

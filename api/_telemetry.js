@@ -73,7 +73,7 @@ export async function fetchTelemetry() {
     }`;
   const user = await githubGraphQL(query, {
     login: USERNAME,
-    userId: "MDQ6VXNlcjEwNjE5ODc2Nw==",
+    userId: "MDQ6VXNlcjUxMTM2MDIy",
     from: isoDate(from),
     to: isoDate(to)
   });

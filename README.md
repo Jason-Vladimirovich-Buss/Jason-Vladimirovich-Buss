@@ -28,29 +28,29 @@
 
 <div align="center">
 <img src="./assets/profile-tech.svg" width="100%" alt="Animated technology heading" />
-<img src="./assets/img/python.svg" width="48" height="48" alt="python" />
-<img src="./assets/img/javascript.svg" width="48" height="48" alt="javascript" />
-<img src="./assets/img/typescript.svg" width="48" height="48" alt="typescript" />
-<img src="./assets/img/html5.svg" width="48" height="48" alt="html5" />
-<img src="./assets/img/css3.svg" width="48" height="48" alt="css3" />
-<img src="./assets/img/reactjs.svg" width="48" height="48" alt="reactjs" />
-<img src="./assets/img/nodejs.svg" width="48" height="48" alt="nodejs" />
-<img src="./assets/img/tailwindcss.svg" width="48" height="48" alt="tailwindcss" />
-<img src="./assets/img/vitejs.svg" width="48" height="48" alt="vitejs" />
-<img src="./assets/img/php.svg" width="48" height="48" alt="php" />
-<img src="./assets/img/java.svg" width="48" height="48" alt="java" />
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c-sharp.svg" width="48" height="48" alt="csharp" />
-<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="48" height="48" alt="c++" />
-<img src="./assets/img/c.svg" width="48" height="48" alt="c" />
+<img src="./assets/img/python.svg" width="60" height="60" alt="python" />
+<img src="./assets/img/javascript.svg" width="60" height="60" alt="javascript" />
+<img src="./assets/img/typescript.svg" width="60" height="60" alt="typescript" />
+<img src="./assets/img/html5.svg" width="60" height="60" alt="html5" />
+<img src="./assets/img/css3.svg" width="60" height="60" alt="css3" />
+<img src="./assets/img/reactjs.svg" width="60" height="60" alt="reactjs" />
+<img src="./assets/img/nodejs.svg" width="60" height="60" alt="nodejs" />
+<img src="./assets/img/tailwindcss.svg" width="60" height="60" alt="tailwindcss" />
+<img src="./assets/img/vitejs.svg" width="60" height="60" alt="vitejs" />
+<img src="./assets/img/php.svg" width="60" height="60" alt="php" />
+<img src="./assets/img/java.svg" width="60" height="60" alt="java" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c-sharp.svg" width="60" height="60" alt="csharp" />
+<img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="60" height="60" alt="c++" />
+<img src="./assets/img/c.svg" width="60" height="60" alt="c" />
 <br/><br/>
-<img src="./assets/img/windows.svg" width="48" height="48" alt="windows" />
-<img src="./assets/img/linux.svg" width="48" height="48" alt="linux" />
-<img src="./assets/img/kali.svg" width="48" height="48" alt="kali" />
-<img src="./assets/img/vscode.svg" width="48" height="48" alt="vscode" />
-<img src="./assets/img/visualstudio.svg" width="48" height="48" alt="visualstudio" />
-<img src="./assets/img/git.svg" width="48" height="48" alt="git" />
-<img src="./assets/img/github.svg" width="48" height="48" alt="github" />
-<img src="./assets/img/bash.svg" width="48" height="48" alt="bash" />
+<img src="./assets/img/windows.svg" width="60" height="60" alt="windows" />
+<img src="./assets/img/linux.svg" width="60" height="60" alt="linux" />
+<img src="./assets/img/kali.svg" width="60" height="60" alt="kali" />
+<img src="./assets/img/vscode.svg" width="60" height="60" alt="vscode" />
+<img src="./assets/img/visualstudio.svg" width="60" height="60" alt="visualstudio" />
+<img src="./assets/img/git.svg" width="60" height="60" alt="git" />
+<img src="./assets/img/github.svg" width="60" height="60" alt="github" />
+<img src="./assets/img/bash.svg" width="60" height="60" alt="bash" />
 </div>
 
 <div align="center">

@@ -43,7 +43,14 @@
 <img src="./assets/img/c++.svg" width="48" height="48" alt="c++" />
 <img src="./assets/img/c.svg" width="48" height="48" alt="c" />
 <br/><br/>
-<img src="./assets/img/animated-tools.svg" width="100%" alt="Animated development tools and operating systems" />
+<img src="./assets/img/windows.svg" width="48" height="48" alt="windows" />
+<img src="./assets/img/linux.svg" width="48" height="48" alt="linux" />
+<img src="./assets/img/kali.svg" width="48" height="48" alt="kali" />
+<img src="./assets/img/vscode.svg" width="48" height="48" alt="vscode" />
+<img src="./assets/img/visualstudio.svg" width="48" height="48" alt="visualstudio" />
+<img src="./assets/img/git.svg" width="48" height="48" alt="git" />
+<img src="./assets/img/github.svg" width="48" height="48" alt="github" />
+<img src="./assets/img/bash.svg" width="48" height="48" alt="bash" />
 </div>
 
 <div align="center">

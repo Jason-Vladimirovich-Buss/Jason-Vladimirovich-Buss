@@ -34,6 +34,8 @@
 <img src="./assets/img/html5.svg" width="60" height="60" alt="html5" />
 <img src="./assets/img/css3.svg" width="60" height="60" alt="css3" />
 <img src="./assets/img/reactjs.svg" width="60" height="60" alt="reactjs" />
+<br/>
+
 <img src="./assets/img/nodejs.svg" width="60" height="60" alt="nodejs" />
 <img src="./assets/img/tailwindcss.svg" width="60" height="60" alt="tailwindcss" />
 <img src="./assets/img/vitejs.svg" width="60" height="60" alt="vitejs" />

@@ -65,7 +65,7 @@
 <img src="./assets/profile-activity.svg" width="100%" alt="Animated GitHub activity heading" />
 
 <a href="https://jason-live-profile.vercel.app/api/telemetry" title="Open live GitHub telemetry data">
-  <img src="https://jason-live-profile.vercel.app/api/telemetry-badge" width="100%" alt="Live GitHub telemetry: contributions, commits, pull requests, issues, activity and programming languages" />
+  <img src="https://jason-live-profile.vercel.app/api/telemetry-badge?v=20261230-0033" width="100%" alt="Live GitHub telemetry: contributions, commits, pull requests, issues, activity and programming languages" />
 </a>
 </div>
 

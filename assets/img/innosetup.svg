@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256">
+<style>@keyframes logo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}@keyframes logo-breathe{0%,100%{opacity:1}50%{opacity:.94}}.logo-motion{transform-box:fill-box;transform-origin:center;animation:logo-float 3.8s ease-in-out infinite,logo-breathe 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.logo-motion{animation:none}}</style>
+<g class="logo-motion"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.88;1" dur="2.4s" repeatCount="indefinite"/><title>Inno Setup</title><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.8s" repeatCount="indefinite"/><rect width="256" height="256" rx="60" fill="#242938"/>
+<rect x="38" y="38" width="180" height="180" rx="34" fill="#264B99"/>
+<path d="M77 92H179V111H77ZM77 124H179V143H77ZM77 156H145V175H77Z" fill="#FFFFFF"/>
+<path d="M163 151L190 178M190 151L163 178" stroke="#8FC7FF" stroke-width="9" stroke-linecap="round"/></g></g></g>
+</svg>

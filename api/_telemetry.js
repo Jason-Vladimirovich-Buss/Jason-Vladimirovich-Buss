@@ -52,6 +52,7 @@ export async function fetchTelemetry() {
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
           totalCount
           nodes {
+            isPrivate
             languages(first: 8, orderBy: { field: SIZE, direction: DESC }) {
               edges {
                 size
@@ -73,7 +74,11 @@ export async function fetchTelemetry() {
   const days = collection.contributionCalendar.weeks.flatMap(week => week.contributionDays);
   const recentDays = days.slice(-30);
   const languages = new Map();
+  let privateRepositories = 0;
+  let publicRepositories = 0;
   for (const repository of user.repositories.nodes) {
+    if (repository.isPrivate) privateRepositories++;
+    else publicRepositories++;
     for (const edge of repository.languages.edges) {
       const current = languages.get(edge.node.name) || { name: edge.node.name, color: edge.node.color, bytes: 0 };
       current.bytes += edge.size;
@@ -92,6 +97,9 @@ export async function fetchTelemetry() {
     contributedRepositories: collection.totalRepositoriesWithContributedCommits,
     privateContributions: collection.restrictedContributionsCount,
     repositories: user.repositories.totalCount,
+    privateRepositories,
+    publicRepositories,
+    repositoryInventoryReturned: user.repositories.nodes.length,
     recent30Days: recentDays.map(day => ({ date: day.date, count: day.contributionCount })),
     languages: [...languages.values()].sort((a, b) => b.bytes - a.bytes).slice(0, 6),
     updatedAt: to.toISOString()

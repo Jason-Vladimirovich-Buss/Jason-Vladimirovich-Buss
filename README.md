@@ -43,6 +43,7 @@
 <img src="./assets/img/java.svg" width="64" height="64" alt="java" />
 <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/c-sharp.svg" width="64" height="64" alt="csharp" />
 <img src="https://raw.githubusercontent.com/Jason-Vladimirovich-Buss/Jason-Vladimirovich-Buss/main/assets/img/cpp.svg" width="64" height="64" alt="c++" />
+<img src="./assets/img/rust.svg" width="64" height="64" alt="rust" />
 <img src="./assets/img/c.svg" width="64" height="64" alt="c" />
 <br/><br/>
 <img src="./assets/img/windows.svg" width="64" height="64" alt="windows" />

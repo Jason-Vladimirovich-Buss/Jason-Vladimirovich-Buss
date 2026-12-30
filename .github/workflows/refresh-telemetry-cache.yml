@@ -43,7 +43,7 @@ jobs:
 
               def refresh_src(src_match):
                   global_count[0] += 1
-                  url = src_match.group(2)
+                  url = src_match.group(3)
                   if url.startswith(("data:", "blob:")):
                       return src_match.group(0)
                   url = re.sub(r"([?&])v=[^&#\s\"']+", "", url)

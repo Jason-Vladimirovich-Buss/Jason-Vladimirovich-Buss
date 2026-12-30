@@ -40,9 +40,26 @@ export default async function handler(req, res) {
       const height = Math.max(2, Math.round((day.count / max) * 34));
       return `<rect x="${26 + index * 11}" y="${218 - height}" width="7" height="${height}" rx="2" fill="#22d3ee" opacity="${day.count ? .9 : .2}"><title>${escapeXml(day.date)}: ${day.count} contributions</title></rect>`;
     }).join("");
-    const languageText = data.languages.slice(0, 4).map(language => escapeXml(language.name)).join("  /  ") || "No language data";
+    const languageNames = data.languages.map(language => language.name);
+    const languageLines = [];
+    let currentLine = "";
+    for (const name of languageNames) {
+      const candidate = currentLine ? currentLine + "  ·  " + name : name;
+      if (candidate.length > 78 && currentLine) {
+        languageLines.push(currentLine);
+        currentLine = name;
+      } else {
+        currentLine = candidate;
+      }
+    }
+    if (currentLine) languageLines.push(currentLine);
+    if (!languageLines.length) languageLines.push("No language data");
+    const languageText = languageLines.map((line, index) =>
+      `<text x="390" y="${210 + index * 21}" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial" font-size="12">${escapeXml(line)}</text>`
+    ).join("");
+    const svgHeight = Math.max(278, 232 + languageLines.length * 21 + 30);
     const updated = new Date(data.updatedAt).toISOString().replace("T", " ").slice(0, 19) + " UTC";
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" aria-label="Live GitHub telemetry for ${escapeXml(data.username)}">
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="960" height="${svgHeight}" viewBox="0 0 960 ${svgHeight}" role="img" aria-label="Live GitHub telemetry for ${escapeXml(data.username)}">
       <defs><linearGradient id="border" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
       <rect x="1" y="1" width="958" height="276" rx="18" fill="#050b18" stroke="#263b59"/>
       <text x="24" y="31" fill="#f8fafc" font-family="Inter,Segoe UI,Arial" font-size="16" font-weight="800" letter-spacing="1.5">GITHUB TELEMETRY</text>
@@ -52,9 +69,9 @@ export default async function handler(req, res) {
       <line x1="24" y1="220" x2="354" y2="220" stroke="#263b59"/>
       ${bars}
       <text x="390" y="190" fill="#9fb4d0" font-family="Inter,Segoe UI,Arial" font-size="10" font-weight="700" letter-spacing="1">CODE LANGUAGES</text>
-      <text x="390" y="214" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial" font-size="13">${languageText}</text>
-      <text x="390" y="239" fill="#64748b" font-family="Inter,Segoe UI,Arial" font-size="10">365D commits: ${number(data.commitsLast365Days)}  ·  Reviews: ${number(data.reviews)}  ·  Contributed repos: ${number(data.contributedRepositories)}  ·  Private contributions: ${number(data.privateContributions)}  ·  Public repos: ${number(data.publicRepositories)}</text>
-      <text x="936" y="260" fill="#64748b" font-family="Inter,Segoe UI,Arial" font-size="9" text-anchor="end">UPDATED ${updated}</text>
+      ${languageText}
+      <text x="390" y="${210 + languageLines.length * 21 + 9}" fill="#64748b" font-family="Inter,Segoe UI,Arial" font-size="10">365D commits: ${number(data.commitsLast365Days)}  ·  Reviews: ${number(data.reviews)}  ·  Contributed repos: ${number(data.contributedRepositories)}  ·  Private contributions: ${number(data.privateContributions)}  ·  Public repos: ${number(data.publicRepositories)}</text>
+      <text x="936" y="${svgHeight - 12}" fill="#64748b" font-family="Inter,Segoe UI,Arial" font-size="9" text-anchor="end">UPDATED ${updated}</text>
     </svg>`;
     return res.status(200).send(svg);
   } catch (error) {

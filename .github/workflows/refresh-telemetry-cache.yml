@@ -1,0 +1,57 @@
+name: Refresh live telemetry image cache
+
+on:
+  schedule:
+    # Rotate the image URL every five minutes to bypass GitHub's image proxy cache.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-live-telemetry-cache
+  cancel-in-progress: false
+
+jobs:
+  refresh-image-url:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out default branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Rotate telemetry image cache key
+        shell: bash
+        run: |
+          set -euo pipefail
+          CACHE_KEY="$(date -u +'%Y%m%d-%H%M')"
+          export CACHE_KEY
+          python3 - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          path = Path("README.md")
+          content = path.read_text(encoding="utf-8")
+          pattern = r'(https://jason-live-profile\\.vercel\\.app/api/telemetry-badge)\\?v=[^" )]+'
+          updated, count = re.subn(pattern, lambda match: match.group(1) + "?v=" + os.environ["CACHE_KEY"], content)
+          if count != 1:
+              raise SystemExit(f"Expected exactly one telemetry badge URL, found {count}.")
+          path.write_text(updated, encoding="utf-8")
+          print(f"Rotated telemetry cache key to {os.environ['CACHE_KEY']}.")
+
+          PY
+
+      - name: Commit refreshed image URL
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Telemetry image URL is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Refresh live telemetry image cache"
+          git push

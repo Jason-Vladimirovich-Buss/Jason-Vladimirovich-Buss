@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280"><animate attributeName="opacity" values="0.88;1;0.88" dur="4.2s" repeatCount="indefinite"/>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b18"/><stop offset=".55" stop-color="#0b1730"/><stop offset="1" stop-color="#17102c"/></linearGradient>
 <linearGradient id="edge"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#c084fc"/></linearGradient>

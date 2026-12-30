@@ -35,7 +35,7 @@ jobs:
 
           path = Path("README.md")
           content = path.read_text(encoding="utf-8")
-          pattern = r'(https://jason-live-profile\\.vercel\\.app/api/telemetry-badge)\\?v=[^" )]+'
+          pattern = r'(https://jason-live-profile[.]vercel[.]app/api/telemetry-badge)[?]v=[^" )]+'
           updated, count = re.subn(pattern, lambda match: match.group(1) + "?v=" + os.environ["CACHE_KEY"], content)
           if count != 1:
               raise SystemExit(f"Expected exactly one telemetry badge URL, found {count}.")

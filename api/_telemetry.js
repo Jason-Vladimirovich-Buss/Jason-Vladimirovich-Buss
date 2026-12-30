@@ -61,7 +61,7 @@ export async function fetchTelemetry() {
                 }
               }
             }
-            languages(first: 8, orderBy: { field: SIZE, direction: DESC }) {
+            languages(first: 100, orderBy: { field: SIZE, direction: DESC }) {
               edges {
                 size
                 node { name color }
@@ -114,7 +114,7 @@ export async function fetchTelemetry() {
     publicRepositories,
     repositoryInventoryReturned: user.repositories.nodes.length,
     recent30Days: recentDays.map(day => ({ date: day.date, count: day.contributionCount })),
-    languages: [...languages.values()].sort((a, b) => b.bytes - a.bytes).slice(0, 6),
+    languages: [...languages.values()].sort((a, b) => b.bytes - a.bytes),
     updatedAt: to.toISOString()
   };
 }

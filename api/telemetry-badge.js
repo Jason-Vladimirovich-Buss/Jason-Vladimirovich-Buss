@@ -22,7 +22,7 @@ export default async function handler(req, res) {
     const data = await fetchTelemetry();
     const metrics = [
       ["CONTRIBUTIONS", data.totalContributions, "#22d3ee"],
-      ["ALL COMMITS", data.commits, "#a78bfa"],
+      ["OWNED REPO COMMITS", data.commits, "#a78bfa"],
       ["PRIVATE REPOS", data.privateRepositories, "#f472b6"],
       ["PULL REQUESTS", data.pullRequests, "#34d399"],
       ["ISSUES", data.issues, "#fbbf24"]
